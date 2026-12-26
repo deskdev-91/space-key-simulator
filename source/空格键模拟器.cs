@@ -1180,6 +1180,249 @@ namespace SpaceSimulator
             Color.FromArgb(132, 113, 189),   // 潮青·香槟金
             Color.FromArgb(132, 113, 189),   // 潮青·米灰
             Color.FromArgb(132, 113, 189),   // 潮青·燕麦
+            Color.FromArgb(167, 212, 219),   // 霜青·月白
+            Color.FromArgb(167, 212, 219),   // 霜青·玉色
+            Color.FromArgb(167, 212, 219),   // 霜青·松花
+            Color.FromArgb(167, 212, 219),   // 霜青·藕荷
+            Color.FromArgb(167, 212, 219),   // 霜青·桃粉
+            Color.FromArgb(167, 212, 219),   // 霜青·奶油黄
+            Color.FromArgb(167, 212, 219),   // 霜青·香槟金
+            Color.FromArgb(167, 212, 219),   // 霜青·米灰
+            Color.FromArgb(167, 212, 219),   // 霜青·燕麦
+            Color.FromArgb(161, 213, 227),   // 水青·月白
+            Color.FromArgb(161, 213, 227),   // 水青·玉色
+            Color.FromArgb(161, 213, 227),   // 水青·松花
+            Color.FromArgb(161, 213, 227),   // 水青·藕荷
+            Color.FromArgb(161, 213, 227),   // 水青·桃粉
+            Color.FromArgb(161, 213, 227),   // 水青·奶油黄
+            Color.FromArgb(161, 213, 227),   // 水青·香槟金
+            Color.FromArgb(161, 213, 227),   // 水青·米灰
+            Color.FromArgb(161, 213, 227),   // 水青·燕麦
+            Color.FromArgb(71, 144, 168),   // 澄青·月白
+            Color.FromArgb(71, 144, 168),   // 澄青·玉色
+            Color.FromArgb(71, 144, 168),   // 澄青·松花
+            Color.FromArgb(71, 144, 168),   // 澄青·藕荷
+            Color.FromArgb(71, 144, 168),   // 澄青·桃粉
+            Color.FromArgb(71, 144, 168),   // 澄青·奶油黄
+            Color.FromArgb(71, 144, 168),   // 澄青·香槟金
+            Color.FromArgb(71, 144, 168),   // 澄青·米灰
+            Color.FromArgb(71, 144, 168),   // 澄青·燕麦
+            Color.FromArgb(167, 204, 219),   // 天蓝·月白
+            Color.FromArgb(167, 204, 219),   // 天蓝·玉色
+            Color.FromArgb(167, 204, 219),   // 天蓝·松花
+            Color.FromArgb(167, 204, 219),   // 天蓝·藕荷
+            Color.FromArgb(167, 204, 219),   // 天蓝·桃粉
+            Color.FromArgb(167, 204, 219),   // 天蓝·奶油黄
+            Color.FromArgb(167, 204, 219),   // 天蓝·香槟金
+            Color.FromArgb(167, 204, 219),   // 天蓝·米灰
+            Color.FromArgb(167, 204, 219),   // 天蓝·燕麦
+            Color.FromArgb(54, 93, 112),   // 湖青·月白
+            Color.FromArgb(54, 93, 112),   // 湖青·玉色
+            Color.FromArgb(54, 93, 112),   // 湖青·松花
+            Color.FromArgb(54, 93, 112),   // 湖青·藕荷
+            Color.FromArgb(54, 93, 112),   // 湖青·桃粉
+            Color.FromArgb(54, 93, 112),   // 湖青·奶油黄
+            Color.FromArgb(54, 93, 112),   // 湖青·香槟金
+            Color.FromArgb(54, 93, 112),   // 湖青·米灰
+            Color.FromArgb(54, 93, 112),   // 湖青·燕麦
+            Color.FromArgb(34, 57, 71),   // 石黛·月白
+            Color.FromArgb(34, 57, 71),   // 石黛·玉色
+            Color.FromArgb(34, 57, 71),   // 石黛·松花
+            Color.FromArgb(34, 57, 71),   // 石黛·藕荷
+            Color.FromArgb(34, 57, 71),   // 石黛·桃粉
+            Color.FromArgb(34, 57, 71),   // 石黛·奶油黄
+            Color.FromArgb(34, 57, 71),   // 石黛·香槟金
+            Color.FromArgb(34, 57, 71),   // 石黛·米灰
+            Color.FromArgb(34, 57, 71),   // 石黛·燕麦
+            Color.FromArgb(49, 69, 82),   // 青墨·月白
+            Color.FromArgb(49, 69, 82),   // 青墨·玉色
+            Color.FromArgb(49, 69, 82),   // 青墨·松花
+            Color.FromArgb(49, 69, 82),   // 青墨·藕荷
+            Color.FromArgb(49, 69, 82),   // 青墨·桃粉
+            Color.FromArgb(49, 69, 82),   // 青墨·奶油黄
+            Color.FromArgb(49, 69, 82),   // 青墨·香槟金
+            Color.FromArgb(49, 69, 82),   // 青墨·米灰
+            Color.FromArgb(49, 69, 82),   // 青墨·燕麦
+            Color.FromArgb(50, 73, 92),   // 深苍·月白
+            Color.FromArgb(50, 73, 92),   // 深苍·玉色
+            Color.FromArgb(50, 73, 92),   // 深苍·松花
+            Color.FromArgb(50, 73, 92),   // 深苍·藕荷
+            Color.FromArgb(50, 73, 92),   // 深苍·桃粉
+            Color.FromArgb(50, 73, 92),   // 深苍·奶油黄
+            Color.FromArgb(50, 73, 92),   // 深苍·香槟金
+            Color.FromArgb(50, 73, 92),   // 深苍·米灰
+            Color.FromArgb(50, 73, 92),   // 深苍·燕麦
+            Color.FromArgb(29, 46, 61),   // 苍黛·月白
+            Color.FromArgb(29, 46, 61),   // 苍黛·玉色
+            Color.FromArgb(29, 46, 61),   // 苍黛·松花
+            Color.FromArgb(29, 46, 61),   // 苍黛·藕荷
+            Color.FromArgb(29, 46, 61),   // 苍黛·桃粉
+            Color.FromArgb(29, 46, 61),   // 苍黛·奶油黄
+            Color.FromArgb(29, 46, 61),   // 苍黛·香槟金
+            Color.FromArgb(29, 46, 61),   // 苍黛·米灰
+            Color.FromArgb(29, 46, 61),   // 苍黛·燕麦
+            Color.FromArgb(113, 148, 189),   // 烟蓝·月白
+            Color.FromArgb(113, 148, 189),   // 烟蓝·玉色
+            Color.FromArgb(113, 148, 189),   // 烟蓝·松花
+            Color.FromArgb(113, 148, 189),   // 烟蓝·藕荷
+            Color.FromArgb(113, 148, 189),   // 烟蓝·桃粉
+            Color.FromArgb(113, 148, 189),   // 烟蓝·奶油黄
+            Color.FromArgb(113, 148, 189),   // 烟蓝·香槟金
+            Color.FromArgb(113, 148, 189),   // 烟蓝·米灰
+            Color.FromArgb(113, 148, 189),   // 烟蓝·燕麦
+            Color.FromArgb(54, 79, 112),   // 蓝灰·月白
+            Color.FromArgb(54, 79, 112),   // 蓝灰·玉色
+            Color.FromArgb(54, 79, 112),   // 蓝灰·松花
+            Color.FromArgb(54, 79, 112),   // 蓝灰·藕荷
+            Color.FromArgb(54, 79, 112),   // 蓝灰·桃粉
+            Color.FromArgb(54, 79, 112),   // 蓝灰·奶油黄
+            Color.FromArgb(54, 79, 112),   // 蓝灰·香槟金
+            Color.FromArgb(54, 79, 112),   // 蓝灰·米灰
+            Color.FromArgb(54, 79, 112),   // 蓝灰·燕麦
+            Color.FromArgb(56, 91, 148),   // 静青·月白
+            Color.FromArgb(56, 91, 148),   // 静青·玉色
+            Color.FromArgb(56, 91, 148),   // 静青·松花
+            Color.FromArgb(56, 91, 148),   // 静青·藕荷
+            Color.FromArgb(56, 91, 148),   // 静青·桃粉
+            Color.FromArgb(56, 91, 148),   // 静青·奶油黄
+            Color.FromArgb(56, 91, 148),   // 静青·香槟金
+            Color.FromArgb(56, 91, 148),   // 静青·米灰
+            Color.FromArgb(56, 91, 148),   // 静青·燕麦
+            Color.FromArgb(37, 45, 61),   // 幽黛·月白
+            Color.FromArgb(37, 45, 61),   // 幽黛·玉色
+            Color.FromArgb(37, 45, 61),   // 幽黛·松花
+            Color.FromArgb(37, 45, 61),   // 幽黛·藕荷
+            Color.FromArgb(37, 45, 61),   // 幽黛·桃粉
+            Color.FromArgb(37, 45, 61),   // 幽黛·奶油黄
+            Color.FromArgb(37, 45, 61),   // 幽黛·香槟金
+            Color.FromArgb(37, 45, 61),   // 幽黛·米灰
+            Color.FromArgb(37, 45, 61),   // 幽黛·燕麦
+            Color.FromArgb(69, 86, 128),   // 海蓝·月白
+            Color.FromArgb(69, 86, 128),   // 海蓝·玉色
+            Color.FromArgb(69, 86, 128),   // 海蓝·松花
+            Color.FromArgb(69, 86, 128),   // 海蓝·藕荷
+            Color.FromArgb(69, 86, 128),   // 海蓝·桃粉
+            Color.FromArgb(69, 86, 128),   // 海蓝·奶油黄
+            Color.FromArgb(69, 86, 128),   // 海蓝·香槟金
+            Color.FromArgb(69, 86, 128),   // 海蓝·米灰
+            Color.FromArgb(69, 86, 128),   // 海蓝·燕麦
+            Color.FromArgb(71, 95, 168),   // 涛青·月白
+            Color.FromArgb(71, 95, 168),   // 涛青·玉色
+            Color.FromArgb(71, 95, 168),   // 涛青·松花
+            Color.FromArgb(71, 95, 168),   // 涛青·藕荷
+            Color.FromArgb(71, 95, 168),   // 涛青·桃粉
+            Color.FromArgb(71, 95, 168),   // 涛青·奶油黄
+            Color.FromArgb(71, 95, 168),   // 涛青·香槟金
+            Color.FromArgb(71, 95, 168),   // 涛青·米灰
+            Color.FromArgb(71, 95, 168),   // 涛青·燕麦
+            Color.FromArgb(55, 63, 92),   // 沉青·月白
+            Color.FromArgb(55, 63, 92),   // 沉青·玉色
+            Color.FromArgb(55, 63, 92),   // 沉青·松花
+            Color.FromArgb(55, 63, 92),   // 沉青·藕荷
+            Color.FromArgb(55, 63, 92),   // 沉青·桃粉
+            Color.FromArgb(55, 63, 92),   // 沉青·奶油黄
+            Color.FromArgb(55, 63, 92),   // 沉青·香槟金
+            Color.FromArgb(55, 63, 92),   // 沉青·米灰
+            Color.FromArgb(55, 63, 92),   // 沉青·燕麦
+            Color.FromArgb(161, 172, 227),   // 素青·月白
+            Color.FromArgb(161, 172, 227),   // 素青·玉色
+            Color.FromArgb(161, 172, 227),   // 素青·松花
+            Color.FromArgb(161, 172, 227),   // 素青·藕荷
+            Color.FromArgb(161, 172, 227),   // 素青·桃粉
+            Color.FromArgb(161, 172, 227),   // 素青·奶油黄
+            Color.FromArgb(161, 172, 227),   // 素青·香槟金
+            Color.FromArgb(161, 172, 227),   // 素青·米灰
+            Color.FromArgb(161, 172, 227),   // 素青·燕麦
+            Color.FromArgb(56, 67, 148),   // 寒蓝·月白
+            Color.FromArgb(56, 67, 148),   // 寒蓝·玉色
+            Color.FromArgb(56, 67, 148),   // 寒蓝·松花
+            Color.FromArgb(56, 67, 148),   // 寒蓝·藕荷
+            Color.FromArgb(56, 67, 148),   // 寒蓝·桃粉
+            Color.FromArgb(56, 67, 148),   // 寒蓝·奶油黄
+            Color.FromArgb(56, 67, 148),   // 寒蓝·香槟金
+            Color.FromArgb(56, 67, 148),   // 寒蓝·米灰
+            Color.FromArgb(56, 67, 148),   // 寒蓝·燕麦
+            Color.FromArgb(64, 67, 97),   // 沁蓝·月白
+            Color.FromArgb(64, 67, 97),   // 沁蓝·玉色
+            Color.FromArgb(64, 67, 97),   // 沁蓝·松花
+            Color.FromArgb(64, 67, 97),   // 沁蓝·藕荷
+            Color.FromArgb(64, 67, 97),   // 沁蓝·桃粉
+            Color.FromArgb(64, 67, 97),   // 沁蓝·奶油黄
+            Color.FromArgb(64, 67, 97),   // 沁蓝·香槟金
+            Color.FromArgb(64, 67, 97),   // 沁蓝·米灰
+            Color.FromArgb(64, 67, 97),   // 沁蓝·燕麦
+            Color.FromArgb(69, 72, 128),   // 霁蓝·月白
+            Color.FromArgb(69, 72, 128),   // 霁蓝·玉色
+            Color.FromArgb(69, 72, 128),   // 霁蓝·松花
+            Color.FromArgb(69, 72, 128),   // 霁蓝·藕荷
+            Color.FromArgb(69, 72, 128),   // 霁蓝·桃粉
+            Color.FromArgb(69, 72, 128),   // 霁蓝·奶油黄
+            Color.FromArgb(69, 72, 128),   // 霁蓝·香槟金
+            Color.FromArgb(69, 72, 128),   // 霁蓝·米灰
+            Color.FromArgb(69, 72, 128),   // 霁蓝·燕麦
+            Color.FromArgb(155, 155, 235),   // 天碧·月白
+            Color.FromArgb(155, 155, 235),   // 天碧·玉色
+            Color.FromArgb(155, 155, 235),   // 天碧·松花
+            Color.FromArgb(155, 155, 235),   // 天碧·藕荷
+            Color.FromArgb(155, 155, 235),   // 天碧·桃粉
+            Color.FromArgb(155, 155, 235),   // 天碧·奶油黄
+            Color.FromArgb(155, 155, 235),   // 天碧·香槟金
+            Color.FromArgb(155, 155, 235),   // 天碧·米灰
+            Color.FromArgb(155, 155, 235),   // 天碧·燕麦
+            Color.FromArgb(117, 113, 189),   // 碧青·月白
+            Color.FromArgb(117, 113, 189),   // 碧青·玉色
+            Color.FromArgb(117, 113, 189),   // 碧青·松花
+            Color.FromArgb(117, 113, 189),   // 碧青·藕荷
+            Color.FromArgb(117, 113, 189),   // 碧青·桃粉
+            Color.FromArgb(117, 113, 189),   // 碧青·奶油黄
+            Color.FromArgb(117, 113, 189),   // 碧青·香槟金
+            Color.FromArgb(117, 113, 189),   // 碧青·米灰
+            Color.FromArgb(117, 113, 189),   // 碧青·燕麦
+            Color.FromArgb(58, 54, 112),   // 砚青·月白
+            Color.FromArgb(58, 54, 112),   // 砚青·玉色
+            Color.FromArgb(58, 54, 112),   // 砚青·松花
+            Color.FromArgb(58, 54, 112),   // 砚青·藕荷
+            Color.FromArgb(58, 54, 112),   // 砚青·桃粉
+            Color.FromArgb(58, 54, 112),   // 砚青·奶油黄
+            Color.FromArgb(58, 54, 112),   // 砚青·香槟金
+            Color.FromArgb(58, 54, 112),   // 砚青·米灰
+            Color.FromArgb(58, 54, 112),   // 砚青·燕麦
+            Color.FromArgb(67, 56, 148),   // 冷蓝·月白
+            Color.FromArgb(67, 56, 148),   // 冷蓝·玉色
+            Color.FromArgb(67, 56, 148),   // 冷蓝·松花
+            Color.FromArgb(67, 56, 148),   // 冷蓝·藕荷
+            Color.FromArgb(67, 56, 148),   // 冷蓝·桃粉
+            Color.FromArgb(67, 56, 148),   // 冷蓝·奶油黄
+            Color.FromArgb(67, 56, 148),   // 冷蓝·香槟金
+            Color.FromArgb(67, 56, 148),   // 冷蓝·米灰
+            Color.FromArgb(67, 56, 148),   // 冷蓝·燕麦
+            Color.FromArgb(70, 64, 97),   // 秋青·月白
+            Color.FromArgb(70, 64, 97),   // 秋青·玉色
+            Color.FromArgb(70, 64, 97),   // 秋青·松花
+            Color.FromArgb(70, 64, 97),   // 秋青·藕荷
+            Color.FromArgb(70, 64, 97),   // 秋青·桃粉
+            Color.FromArgb(70, 64, 97),   // 秋青·奶油黄
+            Color.FromArgb(70, 64, 97),   // 秋青·香槟金
+            Color.FromArgb(70, 64, 97),   // 秋青·米灰
+            Color.FromArgb(70, 64, 97),   // 秋青·燕麦
+            Color.FromArgb(173, 161, 227),   // 云蓝·月白
+            Color.FromArgb(173, 161, 227),   // 云蓝·玉色
+            Color.FromArgb(173, 161, 227),   // 云蓝·松花
+            Color.FromArgb(173, 161, 227),   // 云蓝·藕荷
+            Color.FromArgb(173, 161, 227),   // 云蓝·桃粉
+            Color.FromArgb(173, 161, 227),   // 云蓝·奶油黄
+            Color.FromArgb(173, 161, 227),   // 云蓝·香槟金
+            Color.FromArgb(173, 161, 227),   // 云蓝·米灰
+            Color.FromArgb(173, 161, 227),   // 云蓝·燕麦
+            Color.FromArgb(175, 155, 235),   // 露蓝·月白
+            Color.FromArgb(175, 155, 235),   // 露蓝·玉色
+            Color.FromArgb(175, 155, 235),   // 露蓝·松花
+            Color.FromArgb(175, 155, 235),   // 露蓝·藕荷
+            Color.FromArgb(175, 155, 235),   // 露蓝·桃粉
+            Color.FromArgb(175, 155, 235),   // 露蓝·奶油黄
+            Color.FromArgb(175, 155, 235),   // 露蓝·香槟金
+            Color.FromArgb(175, 155, 235),   // 露蓝·米灰
+            Color.FromArgb(175, 155, 235),   // 露蓝·燕麦
             Color.FromArgb(43, 84, 64),   // 松针墨绿·月白
             Color.FromArgb(43, 84, 64),   // 松针墨绿·玉色
             Color.FromArgb(43, 84, 64),   // 松针墨绿·松花
@@ -1603,6 +1846,195 @@ namespace SpaceSimulator
             Color.FromArgb(56, 148, 129),   // 苔灰·香槟金
             Color.FromArgb(56, 148, 129),   // 苔灰·米灰
             Color.FromArgb(56, 148, 129),   // 苔灰·燕麦
+            Color.FromArgb(88, 97, 64),   // 松青·月白
+            Color.FromArgb(88, 97, 64),   // 松青·玉色
+            Color.FromArgb(88, 97, 64),   // 松青·松花
+            Color.FromArgb(88, 97, 64),   // 松青·藕荷
+            Color.FromArgb(88, 97, 64),   // 松青·桃粉
+            Color.FromArgb(88, 97, 64),   // 松青·奶油黄
+            Color.FromArgb(88, 97, 64),   // 松青·香槟金
+            Color.FromArgb(88, 97, 64),   // 松青·米灰
+            Color.FromArgb(88, 97, 64),   // 松青·燕麦
+            Color.FromArgb(106, 128, 69),   // 杉青·月白
+            Color.FromArgb(106, 128, 69),   // 杉青·玉色
+            Color.FromArgb(106, 128, 69),   // 杉青·松花
+            Color.FromArgb(106, 128, 69),   // 杉青·藕荷
+            Color.FromArgb(106, 128, 69),   // 杉青·桃粉
+            Color.FromArgb(106, 128, 69),   // 杉青·奶油黄
+            Color.FromArgb(106, 128, 69),   // 杉青·香槟金
+            Color.FromArgb(106, 128, 69),   // 杉青·米灰
+            Color.FromArgb(106, 128, 69),   // 杉青·燕麦
+            Color.FromArgb(126, 168, 71),   // 柳青·月白
+            Color.FromArgb(126, 168, 71),   // 柳青·玉色
+            Color.FromArgb(126, 168, 71),   // 柳青·松花
+            Color.FromArgb(126, 168, 71),   // 柳青·藕荷
+            Color.FromArgb(126, 168, 71),   // 柳青·桃粉
+            Color.FromArgb(126, 168, 71),   // 柳青·奶油黄
+            Color.FromArgb(126, 168, 71),   // 柳青·香槟金
+            Color.FromArgb(126, 168, 71),   // 柳青·米灰
+            Color.FromArgb(126, 168, 71),   // 柳青·燕麦
+            Color.FromArgb(151, 189, 113),   // 豆青·月白
+            Color.FromArgb(151, 189, 113),   // 豆青·玉色
+            Color.FromArgb(151, 189, 113),   // 豆青·松花
+            Color.FromArgb(151, 189, 113),   // 豆青·藕荷
+            Color.FromArgb(151, 189, 113),   // 豆青·桃粉
+            Color.FromArgb(151, 189, 113),   // 豆青·奶油黄
+            Color.FromArgb(151, 189, 113),   // 豆青·香槟金
+            Color.FromArgb(151, 189, 113),   // 豆青·米灰
+            Color.FromArgb(151, 189, 113),   // 豆青·燕麦
+            Color.FromArgb(78, 112, 54),   // 茶青·月白
+            Color.FromArgb(78, 112, 54),   // 茶青·玉色
+            Color.FromArgb(78, 112, 54),   // 茶青·松花
+            Color.FromArgb(78, 112, 54),   // 茶青·藕荷
+            Color.FromArgb(78, 112, 54),   // 茶青·桃粉
+            Color.FromArgb(78, 112, 54),   // 茶青·奶油黄
+            Color.FromArgb(78, 112, 54),   // 茶青·香槟金
+            Color.FromArgb(78, 112, 54),   // 茶青·米灰
+            Color.FromArgb(78, 112, 54),   // 茶青·燕麦
+            Color.FromArgb(86, 148, 56),   // 葱青·月白
+            Color.FromArgb(86, 148, 56),   // 葱青·玉色
+            Color.FromArgb(86, 148, 56),   // 葱青·松花
+            Color.FromArgb(86, 148, 56),   // 葱青·藕荷
+            Color.FromArgb(86, 148, 56),   // 葱青·桃粉
+            Color.FromArgb(86, 148, 56),   // 葱青·奶油黄
+            Color.FromArgb(86, 148, 56),   // 葱青·香槟金
+            Color.FromArgb(86, 148, 56),   // 葱青·米灰
+            Color.FromArgb(86, 148, 56),   // 葱青·燕麦
+            Color.FromArgb(74, 97, 64),   // 竹翠·月白
+            Color.FromArgb(74, 97, 64),   // 竹翠·玉色
+            Color.FromArgb(74, 97, 64),   // 竹翠·松花
+            Color.FromArgb(74, 97, 64),   // 竹翠·藕荷
+            Color.FromArgb(74, 97, 64),   // 竹翠·桃粉
+            Color.FromArgb(74, 97, 64),   // 竹翠·奶油黄
+            Color.FromArgb(74, 97, 64),   // 竹翠·香槟金
+            Color.FromArgb(74, 97, 64),   // 竹翠·米灰
+            Color.FromArgb(74, 97, 64),   // 竹翠·燕麦
+            Color.FromArgb(80, 128, 69),   // 翠绿·月白
+            Color.FromArgb(80, 128, 69),   // 翠绿·玉色
+            Color.FromArgb(80, 128, 69),   // 翠绿·松花
+            Color.FromArgb(80, 128, 69),   // 翠绿·藕荷
+            Color.FromArgb(80, 128, 69),   // 翠绿·桃粉
+            Color.FromArgb(80, 128, 69),   // 翠绿·奶油黄
+            Color.FromArgb(80, 128, 69),   // 翠绿·香槟金
+            Color.FromArgb(80, 128, 69),   // 翠绿·米灰
+            Color.FromArgb(80, 128, 69),   // 翠绿·燕麦
+            Color.FromArgb(163, 235, 155),   // 浅翠·月白
+            Color.FromArgb(163, 235, 155),   // 浅翠·玉色
+            Color.FromArgb(163, 235, 155),   // 浅翠·松花
+            Color.FromArgb(163, 235, 155),   // 浅翠·藕荷
+            Color.FromArgb(163, 235, 155),   // 浅翠·桃粉
+            Color.FromArgb(163, 235, 155),   // 浅翠·奶油黄
+            Color.FromArgb(163, 235, 155),   // 浅翠·香槟金
+            Color.FromArgb(163, 235, 155),   // 浅翠·米灰
+            Color.FromArgb(163, 235, 155),   // 浅翠·燕麦
+            Color.FromArgb(119, 189, 113),   // 春碧·月白
+            Color.FromArgb(119, 189, 113),   // 春碧·玉色
+            Color.FromArgb(119, 189, 113),   // 春碧·松花
+            Color.FromArgb(119, 189, 113),   // 春碧·藕荷
+            Color.FromArgb(119, 189, 113),   // 春碧·桃粉
+            Color.FromArgb(119, 189, 113),   // 春碧·奶油黄
+            Color.FromArgb(119, 189, 113),   // 春碧·香槟金
+            Color.FromArgb(119, 189, 113),   // 春碧·米灰
+            Color.FromArgb(119, 189, 113),   // 春碧·燕麦
+            Color.FromArgb(161, 227, 165),   // 新碧·月白
+            Color.FromArgb(161, 227, 165),   // 新碧·玉色
+            Color.FromArgb(161, 227, 165),   // 新碧·松花
+            Color.FromArgb(161, 227, 165),   // 新碧·藕荷
+            Color.FromArgb(161, 227, 165),   // 新碧·桃粉
+            Color.FromArgb(161, 227, 165),   // 新碧·奶油黄
+            Color.FromArgb(161, 227, 165),   // 新碧·香槟金
+            Color.FromArgb(161, 227, 165),   // 新碧·米灰
+            Color.FromArgb(161, 227, 165),   // 新碧·燕麦
+            Color.FromArgb(56, 148, 64),   // 芦青·月白
+            Color.FromArgb(56, 148, 64),   // 芦青·玉色
+            Color.FromArgb(56, 148, 64),   // 芦青·松花
+            Color.FromArgb(56, 148, 64),   // 芦青·藕荷
+            Color.FromArgb(56, 148, 64),   // 芦青·桃粉
+            Color.FromArgb(56, 148, 64),   // 芦青·奶油黄
+            Color.FromArgb(56, 148, 64),   // 芦青·香槟金
+            Color.FromArgb(56, 148, 64),   // 芦青·米灰
+            Color.FromArgb(56, 148, 64),   // 芦青·燕麦
+            Color.FromArgb(64, 97, 70),   // 苇翠·月白
+            Color.FromArgb(64, 97, 70),   // 苇翠·玉色
+            Color.FromArgb(64, 97, 70),   // 苇翠·松花
+            Color.FromArgb(64, 97, 70),   // 苇翠·藕荷
+            Color.FromArgb(64, 97, 70),   // 苇翠·桃粉
+            Color.FromArgb(64, 97, 70),   // 苇翠·奶油黄
+            Color.FromArgb(64, 97, 70),   // 苇翠·香槟金
+            Color.FromArgb(64, 97, 70),   // 苇翠·米灰
+            Color.FromArgb(64, 97, 70),   // 苇翠·燕麦
+            Color.FromArgb(69, 128, 84),   // 蕨青·月白
+            Color.FromArgb(69, 128, 84),   // 蕨青·玉色
+            Color.FromArgb(69, 128, 84),   // 蕨青·松花
+            Color.FromArgb(69, 128, 84),   // 蕨青·藕荷
+            Color.FromArgb(69, 128, 84),   // 蕨青·桃粉
+            Color.FromArgb(69, 128, 84),   // 蕨青·奶油黄
+            Color.FromArgb(69, 128, 84),   // 蕨青·香槟金
+            Color.FromArgb(69, 128, 84),   // 蕨青·米灰
+            Color.FromArgb(69, 128, 84),   // 蕨青·燕麦
+            Color.FromArgb(71, 168, 104),   // 桉青·月白
+            Color.FromArgb(71, 168, 104),   // 桉青·玉色
+            Color.FromArgb(71, 168, 104),   // 桉青·松花
+            Color.FromArgb(71, 168, 104),   // 桉青·藕荷
+            Color.FromArgb(71, 168, 104),   // 桉青·桃粉
+            Color.FromArgb(71, 168, 104),   // 桉青·奶油黄
+            Color.FromArgb(71, 168, 104),   // 桉青·香槟金
+            Color.FromArgb(71, 168, 104),   // 桉青·米灰
+            Color.FromArgb(71, 168, 104),   // 桉青·燕麦
+            Color.FromArgb(113, 189, 144),   // 苹果青·月白
+            Color.FromArgb(113, 189, 144),   // 苹果青·玉色
+            Color.FromArgb(113, 189, 144),   // 苹果青·松花
+            Color.FromArgb(113, 189, 144),   // 苹果青·藕荷
+            Color.FromArgb(113, 189, 144),   // 苹果青·桃粉
+            Color.FromArgb(113, 189, 144),   // 苹果青·奶油黄
+            Color.FromArgb(113, 189, 144),   // 苹果青·香槟金
+            Color.FromArgb(113, 189, 144),   // 苹果青·米灰
+            Color.FromArgb(113, 189, 144),   // 苹果青·燕麦
+            Color.FromArgb(54, 112, 81),   // 抹茶绿·月白
+            Color.FromArgb(54, 112, 81),   // 抹茶绿·玉色
+            Color.FromArgb(54, 112, 81),   // 抹茶绿·松花
+            Color.FromArgb(54, 112, 81),   // 抹茶绿·藕荷
+            Color.FromArgb(54, 112, 81),   // 抹茶绿·桃粉
+            Color.FromArgb(54, 112, 81),   // 抹茶绿·奶油黄
+            Color.FromArgb(54, 112, 81),   // 抹茶绿·香槟金
+            Color.FromArgb(54, 112, 81),   // 抹茶绿·米灰
+            Color.FromArgb(54, 112, 81),   // 抹茶绿·燕麦
+            Color.FromArgb(56, 148, 110),   // 草青·月白
+            Color.FromArgb(56, 148, 110),   // 草青·玉色
+            Color.FromArgb(56, 148, 110),   // 草青·松花
+            Color.FromArgb(56, 148, 110),   // 草青·藕荷
+            Color.FromArgb(56, 148, 110),   // 草青·桃粉
+            Color.FromArgb(56, 148, 110),   // 草青·奶油黄
+            Color.FromArgb(56, 148, 110),   // 草青·香槟金
+            Color.FromArgb(56, 148, 110),   // 草青·米灰
+            Color.FromArgb(56, 148, 110),   // 草青·燕麦
+            Color.FromArgb(167, 219, 200),   // 嫩青·月白
+            Color.FromArgb(167, 219, 200),   // 嫩青·玉色
+            Color.FromArgb(167, 219, 200),   // 嫩青·松花
+            Color.FromArgb(167, 219, 200),   // 嫩青·藕荷
+            Color.FromArgb(167, 219, 200),   // 嫩青·桃粉
+            Color.FromArgb(167, 219, 200),   // 嫩青·奶油黄
+            Color.FromArgb(167, 219, 200),   // 嫩青·香槟金
+            Color.FromArgb(167, 219, 200),   // 嫩青·米灰
+            Color.FromArgb(167, 219, 200),   // 嫩青·燕麦
+            Color.FromArgb(69, 128, 112),   // 苔碧·月白
+            Color.FromArgb(69, 128, 112),   // 苔碧·玉色
+            Color.FromArgb(69, 128, 112),   // 苔碧·松花
+            Color.FromArgb(69, 128, 112),   // 苔碧·藕荷
+            Color.FromArgb(69, 128, 112),   // 苔碧·桃粉
+            Color.FromArgb(69, 128, 112),   // 苔碧·奶油黄
+            Color.FromArgb(69, 128, 112),   // 苔碧·香槟金
+            Color.FromArgb(69, 128, 112),   // 苔碧·米灰
+            Color.FromArgb(69, 128, 112),   // 苔碧·燕麦
+            Color.FromArgb(29, 61, 55),   // 苍碧·月白
+            Color.FromArgb(29, 61, 55),   // 苍碧·玉色
+            Color.FromArgb(29, 61, 55),   // 苍碧·松花
+            Color.FromArgb(29, 61, 55),   // 苍碧·藕荷
+            Color.FromArgb(29, 61, 55),   // 苍碧·桃粉
+            Color.FromArgb(29, 61, 55),   // 苍碧·奶油黄
+            Color.FromArgb(29, 61, 55),   // 苍碧·香槟金
+            Color.FromArgb(29, 61, 55),   // 苍碧·米灰
+            Color.FromArgb(29, 61, 55),   // 苍碧·燕麦
             Color.FromArgb(140, 42, 58),   // 酒红·月白
             Color.FromArgb(140, 42, 58),   // 酒红·玉色
             Color.FromArgb(140, 42, 58),   // 酒红·松花
@@ -1972,6 +2404,168 @@ namespace SpaceSimulator
             Color.FromArgb(97, 75, 64),   // 缇色·香槟金
             Color.FromArgb(97, 75, 64),   // 缇色·米灰
             Color.FromArgb(97, 75, 64),   // 缇色·燕麦
+            Color.FromArgb(97, 64, 79),   // 杏粉·月白
+            Color.FromArgb(97, 64, 79),   // 杏粉·玉色
+            Color.FromArgb(97, 64, 79),   // 杏粉·松花
+            Color.FromArgb(97, 64, 79),   // 杏粉·藕荷
+            Color.FromArgb(97, 64, 79),   // 杏粉·桃粉
+            Color.FromArgb(97, 64, 79),   // 杏粉·奶油黄
+            Color.FromArgb(97, 64, 79),   // 杏粉·香槟金
+            Color.FromArgb(97, 64, 79),   // 杏粉·米灰
+            Color.FromArgb(97, 64, 79),   // 杏粉·燕麦
+            Color.FromArgb(227, 161, 187),   // 樱红·月白
+            Color.FromArgb(227, 161, 187),   // 樱红·玉色
+            Color.FromArgb(227, 161, 187),   // 樱红·松花
+            Color.FromArgb(227, 161, 187),   // 樱红·藕荷
+            Color.FromArgb(227, 161, 187),   // 樱红·桃粉
+            Color.FromArgb(227, 161, 187),   // 樱红·奶油黄
+            Color.FromArgb(227, 161, 187),   // 樱红·香槟金
+            Color.FromArgb(227, 161, 187),   // 樱红·米灰
+            Color.FromArgb(227, 161, 187),   // 樱红·燕麦
+            Color.FromArgb(168, 71, 103),   // 玫粉·月白
+            Color.FromArgb(168, 71, 103),   // 玫粉·玉色
+            Color.FromArgb(168, 71, 103),   // 玫粉·松花
+            Color.FromArgb(168, 71, 103),   // 玫粉·藕荷
+            Color.FromArgb(168, 71, 103),   // 玫粉·桃粉
+            Color.FromArgb(168, 71, 103),   // 玫粉·奶油黄
+            Color.FromArgb(168, 71, 103),   // 玫粉·香槟金
+            Color.FromArgb(168, 71, 103),   // 玫粉·米灰
+            Color.FromArgb(168, 71, 103),   // 玫粉·燕麦
+            Color.FromArgb(189, 113, 137),   // 珊瑚橘·月白
+            Color.FromArgb(189, 113, 137),   // 珊瑚橘·玉色
+            Color.FromArgb(189, 113, 137),   // 珊瑚橘·松花
+            Color.FromArgb(189, 113, 137),   // 珊瑚橘·藕荷
+            Color.FromArgb(189, 113, 137),   // 珊瑚橘·桃粉
+            Color.FromArgb(189, 113, 137),   // 珊瑚橘·奶油黄
+            Color.FromArgb(189, 113, 137),   // 珊瑚橘·香槟金
+            Color.FromArgb(189, 113, 137),   // 珊瑚橘·米灰
+            Color.FromArgb(189, 113, 137),   // 珊瑚橘·燕麦
+            Color.FromArgb(112, 54, 69),   // 柿红·月白
+            Color.FromArgb(112, 54, 69),   // 柿红·玉色
+            Color.FromArgb(112, 54, 69),   // 柿红·松花
+            Color.FromArgb(112, 54, 69),   // 柿红·藕荷
+            Color.FromArgb(112, 54, 69),   // 柿红·桃粉
+            Color.FromArgb(112, 54, 69),   // 柿红·奶油黄
+            Color.FromArgb(112, 54, 69),   // 柿红·香槟金
+            Color.FromArgb(112, 54, 69),   // 柿红·米灰
+            Color.FromArgb(112, 54, 69),   // 柿红·燕麦
+            Color.FromArgb(71, 34, 42),   // 枣泥·月白
+            Color.FromArgb(71, 34, 42),   // 枣泥·玉色
+            Color.FromArgb(71, 34, 42),   // 枣泥·松花
+            Color.FromArgb(71, 34, 42),   // 枣泥·藕荷
+            Color.FromArgb(71, 34, 42),   // 枣泥·桃粉
+            Color.FromArgb(71, 34, 42),   // 枣泥·奶油黄
+            Color.FromArgb(71, 34, 42),   // 枣泥·香槟金
+            Color.FromArgb(71, 34, 42),   // 枣泥·米灰
+            Color.FromArgb(71, 34, 42),   // 枣泥·燕麦
+            Color.FromArgb(97, 64, 69),   // 酒玫·月白
+            Color.FromArgb(97, 64, 69),   // 酒玫·玉色
+            Color.FromArgb(97, 64, 69),   // 酒玫·松花
+            Color.FromArgb(97, 64, 69),   // 酒玫·藕荷
+            Color.FromArgb(97, 64, 69),   // 酒玫·桃粉
+            Color.FromArgb(97, 64, 69),   // 酒玫·奶油黄
+            Color.FromArgb(97, 64, 69),   // 酒玫·香槟金
+            Color.FromArgb(97, 64, 69),   // 酒玫·米灰
+            Color.FromArgb(97, 64, 69),   // 酒玫·燕麦
+            Color.FromArgb(128, 69, 75),   // 胭脂赤·月白
+            Color.FromArgb(128, 69, 75),   // 胭脂赤·玉色
+            Color.FromArgb(128, 69, 75),   // 胭脂赤·松花
+            Color.FromArgb(128, 69, 75),   // 胭脂赤·藕荷
+            Color.FromArgb(128, 69, 75),   // 胭脂赤·桃粉
+            Color.FromArgb(128, 69, 75),   // 胭脂赤·奶油黄
+            Color.FromArgb(128, 69, 75),   // 胭脂赤·香槟金
+            Color.FromArgb(128, 69, 75),   // 胭脂赤·米灰
+            Color.FromArgb(128, 69, 75),   // 胭脂赤·燕麦
+            Color.FromArgb(168, 71, 78),   // 海棠粉·月白
+            Color.FromArgb(168, 71, 78),   // 海棠粉·玉色
+            Color.FromArgb(168, 71, 78),   // 海棠粉·松花
+            Color.FromArgb(168, 71, 78),   // 海棠粉·藕荷
+            Color.FromArgb(168, 71, 78),   // 海棠粉·桃粉
+            Color.FromArgb(168, 71, 78),   // 海棠粉·奶油黄
+            Color.FromArgb(168, 71, 78),   // 海棠粉·香槟金
+            Color.FromArgb(168, 71, 78),   // 海棠粉·米灰
+            Color.FromArgb(168, 71, 78),   // 海棠粉·燕麦
+            Color.FromArgb(189, 113, 115),   // 桃夭·月白
+            Color.FromArgb(189, 113, 115),   // 桃夭·玉色
+            Color.FromArgb(189, 113, 115),   // 桃夭·松花
+            Color.FromArgb(189, 113, 115),   // 桃夭·藕荷
+            Color.FromArgb(189, 113, 115),   // 桃夭·桃粉
+            Color.FromArgb(189, 113, 115),   // 桃夭·奶油黄
+            Color.FromArgb(189, 113, 115),   // 桃夭·香槟金
+            Color.FromArgb(189, 113, 115),   // 桃夭·米灰
+            Color.FromArgb(189, 113, 115),   // 桃夭·燕麦
+            Color.FromArgb(112, 54, 54),   // 榴红·月白
+            Color.FromArgb(112, 54, 54),   // 榴红·玉色
+            Color.FromArgb(112, 54, 54),   // 榴红·松花
+            Color.FromArgb(112, 54, 54),   // 榴红·藕荷
+            Color.FromArgb(112, 54, 54),   // 榴红·桃粉
+            Color.FromArgb(112, 54, 54),   // 榴红·奶油黄
+            Color.FromArgb(112, 54, 54),   // 榴红·香槟金
+            Color.FromArgb(112, 54, 54),   // 榴红·米灰
+            Color.FromArgb(112, 54, 54),   // 榴红·燕麦
+            Color.FromArgb(235, 160, 155),   // 赤樱·月白
+            Color.FromArgb(235, 160, 155),   // 赤樱·玉色
+            Color.FromArgb(235, 160, 155),   // 赤樱·松花
+            Color.FromArgb(235, 160, 155),   // 赤樱·藕荷
+            Color.FromArgb(235, 160, 155),   // 赤樱·桃粉
+            Color.FromArgb(235, 160, 155),   // 赤樱·奶油黄
+            Color.FromArgb(235, 160, 155),   // 赤樱·香槟金
+            Color.FromArgb(235, 160, 155),   // 赤樱·米灰
+            Color.FromArgb(235, 160, 155),   // 赤樱·燕麦
+            Color.FromArgb(97, 68, 64),   // 茜粉·月白
+            Color.FromArgb(97, 68, 64),   // 茜粉·玉色
+            Color.FromArgb(97, 68, 64),   // 茜粉·松花
+            Color.FromArgb(97, 68, 64),   // 茜粉·藕荷
+            Color.FromArgb(97, 68, 64),   // 茜粉·桃粉
+            Color.FromArgb(97, 68, 64),   // 茜粉·奶油黄
+            Color.FromArgb(97, 68, 64),   // 茜粉·香槟金
+            Color.FromArgb(97, 68, 64),   // 茜粉·米灰
+            Color.FromArgb(97, 68, 64),   // 茜粉·燕麦
+            Color.FromArgb(128, 77, 69),   // 绯桃·月白
+            Color.FromArgb(128, 77, 69),   // 绯桃·玉色
+            Color.FromArgb(128, 77, 69),   // 绯桃·松花
+            Color.FromArgb(128, 77, 69),   // 绯桃·藕荷
+            Color.FromArgb(128, 77, 69),   // 绯桃·桃粉
+            Color.FromArgb(128, 77, 69),   // 绯桃·奶油黄
+            Color.FromArgb(128, 77, 69),   // 绯桃·香槟金
+            Color.FromArgb(128, 77, 69),   // 绯桃·米灰
+            Color.FromArgb(128, 77, 69),   // 绯桃·燕麦
+            Color.FromArgb(82, 48, 39),   // 红檀·月白
+            Color.FromArgb(82, 48, 39),   // 红檀·玉色
+            Color.FromArgb(82, 48, 39),   // 红檀·松花
+            Color.FromArgb(82, 48, 39),   // 红檀·藕荷
+            Color.FromArgb(82, 48, 39),   // 红檀·桃粉
+            Color.FromArgb(82, 48, 39),   // 红檀·奶油黄
+            Color.FromArgb(82, 48, 39),   // 红檀·香槟金
+            Color.FromArgb(82, 48, 39),   // 红檀·米灰
+            Color.FromArgb(82, 48, 39),   // 红檀·燕麦
+            Color.FromArgb(92, 65, 55),   // 绛桃·月白
+            Color.FromArgb(92, 65, 55),   // 绛桃·玉色
+            Color.FromArgb(92, 65, 55),   // 绛桃·松花
+            Color.FromArgb(92, 65, 55),   // 绛桃·藕荷
+            Color.FromArgb(92, 65, 55),   // 绛桃·桃粉
+            Color.FromArgb(92, 65, 55),   // 绛桃·奶油黄
+            Color.FromArgb(92, 65, 55),   // 绛桃·香槟金
+            Color.FromArgb(92, 65, 55),   // 绛桃·米灰
+            Color.FromArgb(92, 65, 55),   // 绛桃·燕麦
+            Color.FromArgb(112, 70, 54),   // 朱槿·月白
+            Color.FromArgb(112, 70, 54),   // 朱槿·玉色
+            Color.FromArgb(112, 70, 54),   // 朱槿·松花
+            Color.FromArgb(112, 70, 54),   // 朱槿·藕荷
+            Color.FromArgb(112, 70, 54),   // 朱槿·桃粉
+            Color.FromArgb(112, 70, 54),   // 朱槿·奶油黄
+            Color.FromArgb(112, 70, 54),   // 朱槿·香槟金
+            Color.FromArgb(112, 70, 54),   // 朱槿·米灰
+            Color.FromArgb(112, 70, 54),   // 朱槿·燕麦
+            Color.FromArgb(148, 87, 56),   // 藕红·月白
+            Color.FromArgb(148, 87, 56),   // 藕红·玉色
+            Color.FromArgb(148, 87, 56),   // 藕红·松花
+            Color.FromArgb(148, 87, 56),   // 藕红·藕荷
+            Color.FromArgb(148, 87, 56),   // 藕红·桃粉
+            Color.FromArgb(148, 87, 56),   // 藕红·奶油黄
+            Color.FromArgb(148, 87, 56),   // 藕红·香槟金
+            Color.FromArgb(148, 87, 56),   // 藕红·米灰
+            Color.FromArgb(148, 87, 56),   // 藕红·燕麦
             Color.FromArgb(108, 74, 132),   // 紫棠·月白
             Color.FromArgb(108, 74, 132),   // 紫棠·玉色
             Color.FromArgb(108, 74, 132),   // 紫棠·松花
@@ -2341,6 +2935,168 @@ namespace SpaceSimulator
             Color.FromArgb(97, 64, 87),   // 紫茉莉·香槟金
             Color.FromArgb(97, 64, 87),   // 紫茉莉·米灰
             Color.FromArgb(97, 64, 87),   // 紫茉莉·燕麦
+            Color.FromArgb(72, 64, 97),   // 紫薇·月白
+            Color.FromArgb(72, 64, 97),   // 紫薇·玉色
+            Color.FromArgb(72, 64, 97),   // 紫薇·松花
+            Color.FromArgb(72, 64, 97),   // 紫薇·藕荷
+            Color.FromArgb(72, 64, 97),   // 紫薇·桃粉
+            Color.FromArgb(72, 64, 97),   // 紫薇·奶油黄
+            Color.FromArgb(72, 64, 97),   // 紫薇·香槟金
+            Color.FromArgb(72, 64, 97),   // 紫薇·米灰
+            Color.FromArgb(72, 64, 97),   // 紫薇·燕麦
+            Color.FromArgb(87, 69, 128),   // 紫葵·月白
+            Color.FromArgb(87, 69, 128),   // 紫葵·玉色
+            Color.FromArgb(87, 69, 128),   // 紫葵·松花
+            Color.FromArgb(87, 69, 128),   // 紫葵·藕荷
+            Color.FromArgb(87, 69, 128),   // 紫葵·桃粉
+            Color.FromArgb(87, 69, 128),   // 紫葵·奶油黄
+            Color.FromArgb(87, 69, 128),   // 紫葵·香槟金
+            Color.FromArgb(87, 69, 128),   // 紫葵·米灰
+            Color.FromArgb(87, 69, 128),   // 紫葵·燕麦
+            Color.FromArgb(105, 71, 168),   // 紫荷·月白
+            Color.FromArgb(105, 71, 168),   // 紫荷·玉色
+            Color.FromArgb(105, 71, 168),   // 紫荷·松花
+            Color.FromArgb(105, 71, 168),   // 紫荷·藕荷
+            Color.FromArgb(105, 71, 168),   // 紫荷·桃粉
+            Color.FromArgb(105, 71, 168),   // 紫荷·奶油黄
+            Color.FromArgb(105, 71, 168),   // 紫荷·香槟金
+            Color.FromArgb(105, 71, 168),   // 紫荷·米灰
+            Color.FromArgb(105, 71, 168),   // 紫荷·燕麦
+            Color.FromArgb(143, 113, 189),   // 紫鹃·月白
+            Color.FromArgb(143, 113, 189),   // 紫鹃·玉色
+            Color.FromArgb(143, 113, 189),   // 紫鹃·松花
+            Color.FromArgb(143, 113, 189),   // 紫鹃·藕荷
+            Color.FromArgb(143, 113, 189),   // 紫鹃·桃粉
+            Color.FromArgb(143, 113, 189),   // 紫鹃·奶油黄
+            Color.FromArgb(143, 113, 189),   // 紫鹃·香槟金
+            Color.FromArgb(143, 113, 189),   // 紫鹃·米灰
+            Color.FromArgb(143, 113, 189),   // 紫鹃·燕麦
+            Color.FromArgb(83, 54, 112),   // 紫竹·月白
+            Color.FromArgb(83, 54, 112),   // 紫竹·玉色
+            Color.FromArgb(83, 54, 112),   // 紫竹·松花
+            Color.FromArgb(83, 54, 112),   // 紫竹·藕荷
+            Color.FromArgb(83, 54, 112),   // 紫竹·桃粉
+            Color.FromArgb(83, 54, 112),   // 紫竹·奶油黄
+            Color.FromArgb(83, 54, 112),   // 紫竹·香槟金
+            Color.FromArgb(83, 54, 112),   // 紫竹·米灰
+            Color.FromArgb(83, 54, 112),   // 紫竹·燕麦
+            Color.FromArgb(106, 56, 148),   // 紫芸·月白
+            Color.FromArgb(106, 56, 148),   // 紫芸·玉色
+            Color.FromArgb(106, 56, 148),   // 紫芸·松花
+            Color.FromArgb(106, 56, 148),   // 紫芸·藕荷
+            Color.FromArgb(106, 56, 148),   // 紫芸·桃粉
+            Color.FromArgb(106, 56, 148),   // 紫芸·奶油黄
+            Color.FromArgb(106, 56, 148),   // 紫芸·香槟金
+            Color.FromArgb(106, 56, 148),   // 紫芸·米灰
+            Color.FromArgb(106, 56, 148),   // 紫芸·燕麦
+            Color.FromArgb(83, 64, 97),   // 紫芝·月白
+            Color.FromArgb(83, 64, 97),   // 紫芝·玉色
+            Color.FromArgb(83, 64, 97),   // 紫芝·松花
+            Color.FromArgb(83, 64, 97),   // 紫芝·藕荷
+            Color.FromArgb(83, 64, 97),   // 紫芝·桃粉
+            Color.FromArgb(83, 64, 97),   // 紫芝·奶油黄
+            Color.FromArgb(83, 64, 97),   // 紫芝·香槟金
+            Color.FromArgb(83, 64, 97),   // 紫芝·米灰
+            Color.FromArgb(83, 64, 97),   // 紫芝·燕麦
+            Color.FromArgb(108, 69, 128),   // 紫菱·月白
+            Color.FromArgb(108, 69, 128),   // 紫菱·玉色
+            Color.FromArgb(108, 69, 128),   // 紫菱·松花
+            Color.FromArgb(108, 69, 128),   // 紫菱·藕荷
+            Color.FromArgb(108, 69, 128),   // 紫菱·桃粉
+            Color.FromArgb(108, 69, 128),   // 紫菱·奶油黄
+            Color.FromArgb(108, 69, 128),   // 紫菱·香槟金
+            Color.FromArgb(108, 69, 128),   // 紫菱·米灰
+            Color.FromArgb(108, 69, 128),   // 紫菱·燕麦
+            Color.FromArgb(141, 71, 168),   // 紫兰·月白
+            Color.FromArgb(141, 71, 168),   // 紫兰·玉色
+            Color.FromArgb(141, 71, 168),   // 紫兰·松花
+            Color.FromArgb(141, 71, 168),   // 紫兰·藕荷
+            Color.FromArgb(141, 71, 168),   // 紫兰·桃粉
+            Color.FromArgb(141, 71, 168),   // 紫兰·奶油黄
+            Color.FromArgb(141, 71, 168),   // 紫兰·香槟金
+            Color.FromArgb(141, 71, 168),   // 紫兰·米灰
+            Color.FromArgb(141, 71, 168),   // 紫兰·燕麦
+            Color.FromArgb(172, 113, 189),   // 紫梅·月白
+            Color.FromArgb(172, 113, 189),   // 紫梅·玉色
+            Color.FromArgb(172, 113, 189),   // 紫梅·松花
+            Color.FromArgb(172, 113, 189),   // 紫梅·藕荷
+            Color.FromArgb(172, 113, 189),   // 紫梅·桃粉
+            Color.FromArgb(172, 113, 189),   // 紫梅·奶油黄
+            Color.FromArgb(172, 113, 189),   // 紫梅·香槟金
+            Color.FromArgb(172, 113, 189),   // 紫梅·米灰
+            Color.FromArgb(172, 113, 189),   // 紫梅·燕麦
+            Color.FromArgb(217, 161, 227),   // 紫霜·月白
+            Color.FromArgb(217, 161, 227),   // 紫霜·玉色
+            Color.FromArgb(217, 161, 227),   // 紫霜·松花
+            Color.FromArgb(217, 161, 227),   // 紫霜·藕荷
+            Color.FromArgb(217, 161, 227),   // 紫霜·桃粉
+            Color.FromArgb(217, 161, 227),   // 紫霜·奶油黄
+            Color.FromArgb(217, 161, 227),   // 紫霜·香槟金
+            Color.FromArgb(217, 161, 227),   // 紫霜·米灰
+            Color.FromArgb(217, 161, 227),   // 紫霜·燕麦
+            Color.FromArgb(140, 56, 148),   // 紫绡·月白
+            Color.FromArgb(140, 56, 148),   // 紫绡·玉色
+            Color.FromArgb(140, 56, 148),   // 紫绡·松花
+            Color.FromArgb(140, 56, 148),   // 紫绡·藕荷
+            Color.FromArgb(140, 56, 148),   // 紫绡·桃粉
+            Color.FromArgb(140, 56, 148),   // 紫绡·奶油黄
+            Color.FromArgb(140, 56, 148),   // 紫绡·香槟金
+            Color.FromArgb(140, 56, 148),   // 紫绡·米灰
+            Color.FromArgb(140, 56, 148),   // 紫绡·燕麦
+            Color.FromArgb(96, 64, 97),   // 紫绫·月白
+            Color.FromArgb(96, 64, 97),   // 紫绫·玉色
+            Color.FromArgb(96, 64, 97),   // 紫绫·松花
+            Color.FromArgb(96, 64, 97),   // 紫绫·藕荷
+            Color.FromArgb(96, 64, 97),   // 紫绫·桃粉
+            Color.FromArgb(96, 64, 97),   // 紫绫·奶油黄
+            Color.FromArgb(96, 64, 97),   // 紫绫·香槟金
+            Color.FromArgb(96, 64, 97),   // 紫绫·米灰
+            Color.FromArgb(96, 64, 97),   // 紫绫·燕麦
+            Color.FromArgb(128, 69, 125),   // 紫罗·月白
+            Color.FromArgb(128, 69, 125),   // 紫罗·玉色
+            Color.FromArgb(128, 69, 125),   // 紫罗·松花
+            Color.FromArgb(128, 69, 125),   // 紫罗·藕荷
+            Color.FromArgb(128, 69, 125),   // 紫罗·桃粉
+            Color.FromArgb(128, 69, 125),   // 紫罗·奶油黄
+            Color.FromArgb(128, 69, 125),   // 紫罗·香槟金
+            Color.FromArgb(128, 69, 125),   // 紫罗·米灰
+            Color.FromArgb(128, 69, 125),   // 紫罗·燕麦
+            Color.FromArgb(168, 71, 160),   // 藤萝·月白
+            Color.FromArgb(168, 71, 160),   // 藤萝·玉色
+            Color.FromArgb(168, 71, 160),   // 藤萝·松花
+            Color.FromArgb(168, 71, 160),   // 藤萝·藕荷
+            Color.FromArgb(168, 71, 160),   // 藤萝·桃粉
+            Color.FromArgb(168, 71, 160),   // 藤萝·奶油黄
+            Color.FromArgb(168, 71, 160),   // 藤萝·香槟金
+            Color.FromArgb(168, 71, 160),   // 藤萝·米灰
+            Color.FromArgb(168, 71, 160),   // 藤萝·燕麦
+            Color.FromArgb(92, 55, 84),   // 紫乌·月白
+            Color.FromArgb(92, 55, 84),   // 紫乌·玉色
+            Color.FromArgb(92, 55, 84),   // 紫乌·松花
+            Color.FromArgb(92, 55, 84),   // 紫乌·藕荷
+            Color.FromArgb(92, 55, 84),   // 紫乌·桃粉
+            Color.FromArgb(92, 55, 84),   // 紫乌·奶油黄
+            Color.FromArgb(92, 55, 84),   // 紫乌·香槟金
+            Color.FromArgb(92, 55, 84),   // 紫乌·米灰
+            Color.FromArgb(92, 55, 84),   // 紫乌·燕麦
+            Color.FromArgb(61, 33, 54),   // 紫黛·月白
+            Color.FromArgb(61, 33, 54),   // 紫黛·玉色
+            Color.FromArgb(61, 33, 54),   // 紫黛·松花
+            Color.FromArgb(61, 33, 54),   // 紫黛·藕荷
+            Color.FromArgb(61, 33, 54),   // 紫黛·桃粉
+            Color.FromArgb(61, 33, 54),   // 紫黛·奶油黄
+            Color.FromArgb(61, 33, 54),   // 紫黛·香槟金
+            Color.FromArgb(61, 33, 54),   // 紫黛·米灰
+            Color.FromArgb(61, 33, 54),   // 紫黛·燕麦
+            Color.FromArgb(235, 155, 209),   // 紫雾·月白
+            Color.FromArgb(235, 155, 209),   // 紫雾·玉色
+            Color.FromArgb(235, 155, 209),   // 紫雾·松花
+            Color.FromArgb(235, 155, 209),   // 紫雾·藕荷
+            Color.FromArgb(235, 155, 209),   // 紫雾·桃粉
+            Color.FromArgb(235, 155, 209),   // 紫雾·奶油黄
+            Color.FromArgb(235, 155, 209),   // 紫雾·香槟金
+            Color.FromArgb(235, 155, 209),   // 紫雾·米灰
+            Color.FromArgb(235, 155, 209),   // 紫雾·燕麦
             Color.FromArgb(172, 116, 44),   // 琥珀·月白
             Color.FromArgb(172, 116, 44),   // 琥珀·玉色
             Color.FromArgb(172, 116, 44),   // 琥珀·松花
@@ -2629,6 +3385,132 @@ namespace SpaceSimulator
             Color.FromArgb(126, 128, 69),   // 香槟·香槟金
             Color.FromArgb(126, 128, 69),   // 香槟·米灰
             Color.FromArgb(126, 128, 69),   // 香槟·燕麦
+            Color.FromArgb(97, 76, 64),   // 蜜金·月白
+            Color.FromArgb(97, 76, 64),   // 蜜金·玉色
+            Color.FromArgb(97, 76, 64),   // 蜜金·松花
+            Color.FromArgb(97, 76, 64),   // 蜜金·藕荷
+            Color.FromArgb(97, 76, 64),   // 蜜金·桃粉
+            Color.FromArgb(97, 76, 64),   // 蜜金·奶油黄
+            Color.FromArgb(97, 76, 64),   // 蜜金·香槟金
+            Color.FromArgb(97, 76, 64),   // 蜜金·米灰
+            Color.FromArgb(97, 76, 64),   // 蜜金·燕麦
+            Color.FromArgb(128, 93, 69),   // 稻金·月白
+            Color.FromArgb(128, 93, 69),   // 稻金·玉色
+            Color.FromArgb(128, 93, 69),   // 稻金·松花
+            Color.FromArgb(128, 93, 69),   // 稻金·藕荷
+            Color.FromArgb(128, 93, 69),   // 稻金·桃粉
+            Color.FromArgb(128, 93, 69),   // 稻金·奶油黄
+            Color.FromArgb(128, 93, 69),   // 稻金·香槟金
+            Color.FromArgb(128, 93, 69),   // 稻金·米灰
+            Color.FromArgb(128, 93, 69),   // 稻金·燕麦
+            Color.FromArgb(168, 116, 71),   // 沙黄·月白
+            Color.FromArgb(168, 116, 71),   // 沙黄·玉色
+            Color.FromArgb(168, 116, 71),   // 沙黄·松花
+            Color.FromArgb(168, 116, 71),   // 沙黄·藕荷
+            Color.FromArgb(168, 116, 71),   // 沙黄·桃粉
+            Color.FromArgb(168, 116, 71),   // 沙黄·奶油黄
+            Color.FromArgb(168, 116, 71),   // 沙黄·香槟金
+            Color.FromArgb(168, 116, 71),   // 沙黄·米灰
+            Color.FromArgb(168, 116, 71),   // 沙黄·燕麦
+            Color.FromArgb(189, 152, 113),   // 焦黄·月白
+            Color.FromArgb(189, 152, 113),   // 焦黄·玉色
+            Color.FromArgb(189, 152, 113),   // 焦黄·松花
+            Color.FromArgb(189, 152, 113),   // 焦黄·藕荷
+            Color.FromArgb(189, 152, 113),   // 焦黄·桃粉
+            Color.FromArgb(189, 152, 113),   // 焦黄·奶油黄
+            Color.FromArgb(189, 152, 113),   // 焦黄·香槟金
+            Color.FromArgb(189, 152, 113),   // 焦黄·米灰
+            Color.FromArgb(189, 152, 113),   // 焦黄·燕麦
+            Color.FromArgb(112, 86, 54),   // 秋黄·月白
+            Color.FromArgb(112, 86, 54),   // 秋黄·玉色
+            Color.FromArgb(112, 86, 54),   // 秋黄·松花
+            Color.FromArgb(112, 86, 54),   // 秋黄·藕荷
+            Color.FromArgb(112, 86, 54),   // 秋黄·桃粉
+            Color.FromArgb(112, 86, 54),   // 秋黄·奶油黄
+            Color.FromArgb(112, 86, 54),   // 秋黄·香槟金
+            Color.FromArgb(112, 86, 54),   // 秋黄·米灰
+            Color.FromArgb(112, 86, 54),   // 秋黄·燕麦
+            Color.FromArgb(148, 113, 56),   // 橙红·月白
+            Color.FromArgb(148, 113, 56),   // 橙红·玉色
+            Color.FromArgb(148, 113, 56),   // 橙红·松花
+            Color.FromArgb(148, 113, 56),   // 橙红·藕荷
+            Color.FromArgb(148, 113, 56),   // 橙红·桃粉
+            Color.FromArgb(148, 113, 56),   // 橙红·奶油黄
+            Color.FromArgb(148, 113, 56),   // 橙红·香槟金
+            Color.FromArgb(148, 113, 56),   // 橙红·米灰
+            Color.FromArgb(148, 113, 56),   // 橙红·燕麦
+            Color.FromArgb(97, 85, 64),   // 橘橙·月白
+            Color.FromArgb(97, 85, 64),   // 橘橙·玉色
+            Color.FromArgb(97, 85, 64),   // 橘橙·松花
+            Color.FromArgb(97, 85, 64),   // 橘橙·藕荷
+            Color.FromArgb(97, 85, 64),   // 橘橙·桃粉
+            Color.FromArgb(97, 85, 64),   // 橘橙·奶油黄
+            Color.FromArgb(97, 85, 64),   // 橘橙·香槟金
+            Color.FromArgb(97, 85, 64),   // 橘橙·米灰
+            Color.FromArgb(97, 85, 64),   // 橘橙·燕麦
+            Color.FromArgb(128, 110, 69),   // 金橘·月白
+            Color.FromArgb(128, 110, 69),   // 金橘·玉色
+            Color.FromArgb(128, 110, 69),   // 金橘·松花
+            Color.FromArgb(128, 110, 69),   // 金橘·藕荷
+            Color.FromArgb(128, 110, 69),   // 金橘·桃粉
+            Color.FromArgb(128, 110, 69),   // 金橘·奶油黄
+            Color.FromArgb(128, 110, 69),   // 金橘·香槟金
+            Color.FromArgb(128, 110, 69),   // 金橘·米灰
+            Color.FromArgb(128, 110, 69),   // 金橘·燕麦
+            Color.FromArgb(168, 143, 71),   // 琥珀黄·月白
+            Color.FromArgb(168, 143, 71),   // 琥珀黄·玉色
+            Color.FromArgb(168, 143, 71),   // 琥珀黄·松花
+            Color.FromArgb(168, 143, 71),   // 琥珀黄·藕荷
+            Color.FromArgb(168, 143, 71),   // 琥珀黄·桃粉
+            Color.FromArgb(168, 143, 71),   // 琥珀黄·奶油黄
+            Color.FromArgb(168, 143, 71),   // 琥珀黄·香槟金
+            Color.FromArgb(168, 143, 71),   // 琥珀黄·米灰
+            Color.FromArgb(168, 143, 71),   // 琥珀黄·燕麦
+            Color.FromArgb(189, 175, 113),   // 麦黄·月白
+            Color.FromArgb(189, 175, 113),   // 麦黄·玉色
+            Color.FromArgb(189, 175, 113),   // 麦黄·松花
+            Color.FromArgb(189, 175, 113),   // 麦黄·藕荷
+            Color.FromArgb(189, 175, 113),   // 麦黄·桃粉
+            Color.FromArgb(189, 175, 113),   // 麦黄·奶油黄
+            Color.FromArgb(189, 175, 113),   // 麦黄·香槟金
+            Color.FromArgb(189, 175, 113),   // 麦黄·米灰
+            Color.FromArgb(189, 175, 113),   // 麦黄·燕麦
+            Color.FromArgb(112, 104, 54),   // 蜜柑·月白
+            Color.FromArgb(112, 104, 54),   // 蜜柑·玉色
+            Color.FromArgb(112, 104, 54),   // 蜜柑·松花
+            Color.FromArgb(112, 104, 54),   // 蜜柑·藕荷
+            Color.FromArgb(112, 104, 54),   // 蜜柑·桃粉
+            Color.FromArgb(112, 104, 54),   // 蜜柑·奶油黄
+            Color.FromArgb(112, 104, 54),   // 蜜柑·香槟金
+            Color.FromArgb(112, 104, 54),   // 蜜柑·米灰
+            Color.FromArgb(112, 104, 54),   // 蜜柑·燕麦
+            Color.FromArgb(148, 140, 56),   // 落日金·月白
+            Color.FromArgb(148, 140, 56),   // 落日金·玉色
+            Color.FromArgb(148, 140, 56),   // 落日金·松花
+            Color.FromArgb(148, 140, 56),   // 落日金·藕荷
+            Color.FromArgb(148, 140, 56),   // 落日金·桃粉
+            Color.FromArgb(148, 140, 56),   // 落日金·奶油黄
+            Color.FromArgb(148, 140, 56),   // 落日金·香槟金
+            Color.FromArgb(148, 140, 56),   // 落日金·米灰
+            Color.FromArgb(148, 140, 56),   // 落日金·燕麦
+            Color.FromArgb(97, 95, 64),   // 赭金·月白
+            Color.FromArgb(97, 95, 64),   // 赭金·玉色
+            Color.FromArgb(97, 95, 64),   // 赭金·松花
+            Color.FromArgb(97, 95, 64),   // 赭金·藕荷
+            Color.FromArgb(97, 95, 64),   // 赭金·桃粉
+            Color.FromArgb(97, 95, 64),   // 赭金·奶油黄
+            Color.FromArgb(97, 95, 64),   // 赭金·香槟金
+            Color.FromArgb(97, 95, 64),   // 赭金·米灰
+            Color.FromArgb(97, 95, 64),   // 赭金·燕麦
+            Color.FromArgb(126, 128, 69),   // 铜黄·月白
+            Color.FromArgb(126, 128, 69),   // 铜黄·玉色
+            Color.FromArgb(126, 128, 69),   // 铜黄·松花
+            Color.FromArgb(126, 128, 69),   // 铜黄·藕荷
+            Color.FromArgb(126, 128, 69),   // 铜黄·桃粉
+            Color.FromArgb(126, 128, 69),   // 铜黄·奶油黄
+            Color.FromArgb(126, 128, 69),   // 铜黄·香槟金
+            Color.FromArgb(126, 128, 69),   // 铜黄·米灰
+            Color.FromArgb(126, 128, 69),   // 铜黄·燕麦
             Color.FromArgb(38, 38, 44),   // 玄色·月白
             Color.FromArgb(38, 38, 44),   // 玄色·玉色
             Color.FromArgb(38, 38, 44),   // 玄色·松花
@@ -2908,6 +3790,96 @@ namespace SpaceSimulator
             Color.FromArgb(77, 68, 73),   // 茶褐·香槟金
             Color.FromArgb(77, 68, 73),   // 茶褐·米灰
             Color.FromArgb(77, 68, 73),   // 茶褐·燕麦
+            Color.FromArgb(219, 214, 208),   // 石白·月白
+            Color.FromArgb(219, 214, 208),   // 石白·玉色
+            Color.FromArgb(219, 214, 208),   // 石白·松花
+            Color.FromArgb(219, 214, 208),   // 石白·藕荷
+            Color.FromArgb(219, 214, 208),   // 石白·桃粉
+            Color.FromArgb(219, 214, 208),   // 石白·奶油黄
+            Color.FromArgb(219, 214, 208),   // 石白·香槟金
+            Color.FromArgb(219, 214, 208),   // 石白·米灰
+            Color.FromArgb(219, 214, 208),   // 石白·燕麦
+            Color.FromArgb(129, 130, 120),   // 灰蓝·月白
+            Color.FromArgb(129, 130, 120),   // 灰蓝·玉色
+            Color.FromArgb(129, 130, 120),   // 灰蓝·松花
+            Color.FromArgb(129, 130, 120),   // 灰蓝·藕荷
+            Color.FromArgb(129, 130, 120),   // 灰蓝·桃粉
+            Color.FromArgb(129, 130, 120),   // 灰蓝·奶油黄
+            Color.FromArgb(129, 130, 120),   // 灰蓝·香槟金
+            Color.FromArgb(129, 130, 120),   // 灰蓝·米灰
+            Color.FromArgb(129, 130, 120),   // 灰蓝·燕麦
+            Color.FromArgb(138, 148, 132),   // 灰棕·月白
+            Color.FromArgb(138, 148, 132),   // 灰棕·玉色
+            Color.FromArgb(138, 148, 132),   // 灰棕·松花
+            Color.FromArgb(138, 148, 132),   // 灰棕·藕荷
+            Color.FromArgb(138, 148, 132),   // 灰棕·桃粉
+            Color.FromArgb(138, 148, 132),   // 灰棕·奶油黄
+            Color.FromArgb(138, 148, 132),   // 灰棕·香槟金
+            Color.FromArgb(138, 148, 132),   // 灰棕·米灰
+            Color.FromArgb(138, 148, 132),   // 灰棕·燕麦
+            Color.FromArgb(72, 84, 73),   // 米褐·月白
+            Color.FromArgb(72, 84, 73),   // 米褐·玉色
+            Color.FromArgb(72, 84, 73),   // 米褐·松花
+            Color.FromArgb(72, 84, 73),   // 米褐·藕荷
+            Color.FromArgb(72, 84, 73),   // 米褐·桃粉
+            Color.FromArgb(72, 84, 73),   // 米褐·奶油黄
+            Color.FromArgb(72, 84, 73),   // 米褐·香槟金
+            Color.FromArgb(72, 84, 73),   // 米褐·米灰
+            Color.FromArgb(72, 84, 73),   // 米褐·燕麦
+            Color.FromArgb(107, 112, 110),   // 灰紫·月白
+            Color.FromArgb(107, 112, 110),   // 灰紫·玉色
+            Color.FromArgb(107, 112, 110),   // 灰紫·松花
+            Color.FromArgb(107, 112, 110),   // 灰紫·藕荷
+            Color.FromArgb(107, 112, 110),   // 灰紫·桃粉
+            Color.FromArgb(107, 112, 110),   // 灰紫·奶油黄
+            Color.FromArgb(107, 112, 110),   // 灰紫·香槟金
+            Color.FromArgb(107, 112, 110),   // 灰紫·米灰
+            Color.FromArgb(107, 112, 110),   // 灰紫·燕麦
+            Color.FromArgb(216, 226, 235),   // 素白·月白
+            Color.FromArgb(216, 226, 235),   // 素白·玉色
+            Color.FromArgb(216, 226, 235),   // 素白·松花
+            Color.FromArgb(216, 226, 235),   // 素白·藕荷
+            Color.FromArgb(216, 226, 235),   // 素白·桃粉
+            Color.FromArgb(216, 226, 235),   // 素白·奶油黄
+            Color.FromArgb(216, 226, 235),   // 素白·香槟金
+            Color.FromArgb(216, 226, 235),   // 素白·米灰
+            Color.FromArgb(216, 226, 235),   // 素白·燕麦
+            Color.FromArgb(195, 204, 219),   // 浅灰·月白
+            Color.FromArgb(195, 204, 219),   // 浅灰·玉色
+            Color.FromArgb(195, 204, 219),   // 浅灰·松花
+            Color.FromArgb(195, 204, 219),   // 浅灰·藕荷
+            Color.FromArgb(195, 204, 219),   // 浅灰·桃粉
+            Color.FromArgb(195, 204, 219),   // 浅灰·奶油黄
+            Color.FromArgb(195, 204, 219),   // 浅灰·香槟金
+            Color.FromArgb(195, 204, 219),   // 浅灰·米灰
+            Color.FromArgb(195, 204, 219),   // 浅灰·燕麦
+            Color.FromArgb(78, 72, 84),   // 深灰·月白
+            Color.FromArgb(78, 72, 84),   // 深灰·玉色
+            Color.FromArgb(78, 72, 84),   // 深灰·松花
+            Color.FromArgb(78, 72, 84),   // 深灰·藕荷
+            Color.FromArgb(78, 72, 84),   // 深灰·桃粉
+            Color.FromArgb(78, 72, 84),   // 深灰·奶油黄
+            Color.FromArgb(78, 72, 84),   // 深灰·香槟金
+            Color.FromArgb(78, 72, 84),   // 深灰·米灰
+            Color.FromArgb(78, 72, 84),   // 深灰·燕麦
+            Color.FromArgb(233, 223, 235),   // 霜灰·月白
+            Color.FromArgb(233, 223, 235),   // 霜灰·玉色
+            Color.FromArgb(233, 223, 235),   // 霜灰·松花
+            Color.FromArgb(233, 223, 235),   // 霜灰·藕荷
+            Color.FromArgb(233, 223, 235),   // 霜灰·桃粉
+            Color.FromArgb(233, 223, 235),   // 霜灰·奶油黄
+            Color.FromArgb(233, 223, 235),   // 霜灰·香槟金
+            Color.FromArgb(233, 223, 235),   // 霜灰·米灰
+            Color.FromArgb(233, 223, 235),   // 霜灰·燕麦
+            Color.FromArgb(130, 120, 127),   // 岩灰·月白
+            Color.FromArgb(130, 120, 127),   // 岩灰·玉色
+            Color.FromArgb(130, 120, 127),   // 岩灰·松花
+            Color.FromArgb(130, 120, 127),   // 岩灰·藕荷
+            Color.FromArgb(130, 120, 127),   // 岩灰·桃粉
+            Color.FromArgb(130, 120, 127),   // 岩灰·奶油黄
+            Color.FromArgb(130, 120, 127),   // 岩灰·香槟金
+            Color.FromArgb(130, 120, 127),   // 岩灰·米灰
+            Color.FromArgb(130, 120, 127),   // 岩灰·燕麦
             Color.FromArgb(0, 168, 178),   // 荧光青·月白
             Color.FromArgb(0, 168, 178),   // 荧光青·玉色
             Color.FromArgb(0, 168, 178),   // 荧光青·松花
@@ -3007,6 +3979,24 @@ namespace SpaceSimulator
             Color.FromArgb(219, 26, 116),   // 荧光紫·香槟金
             Color.FromArgb(219, 26, 116),   // 荧光紫·米灰
             Color.FromArgb(219, 26, 116),   // 荧光紫·燕麦
+            Color.FromArgb(219, 94, 26),   // 电光绿·月白
+            Color.FromArgb(219, 94, 26),   // 电光绿·玉色
+            Color.FromArgb(219, 94, 26),   // 电光绿·松花
+            Color.FromArgb(219, 94, 26),   // 电光绿·藕荷
+            Color.FromArgb(219, 94, 26),   // 电光绿·桃粉
+            Color.FromArgb(219, 94, 26),   // 电光绿·奶油黄
+            Color.FromArgb(219, 94, 26),   // 电光绿·香槟金
+            Color.FromArgb(219, 94, 26),   // 电光绿·米灰
+            Color.FromArgb(219, 94, 26),   // 电光绿·燕麦
+            Color.FromArgb(186, 28, 230),   // 霓虹黄·月白
+            Color.FromArgb(186, 28, 230),   // 霓虹黄·玉色
+            Color.FromArgb(186, 28, 230),   // 霓虹黄·松花
+            Color.FromArgb(186, 28, 230),   // 霓虹黄·藕荷
+            Color.FromArgb(186, 28, 230),   // 霓虹黄·桃粉
+            Color.FromArgb(186, 28, 230),   // 霓虹黄·奶油黄
+            Color.FromArgb(186, 28, 230),   // 霓虹黄·香槟金
+            Color.FromArgb(186, 28, 230),   // 霓虹黄·米灰
+            Color.FromArgb(186, 28, 230),   // 霓虹黄·燕麦
             Color.FromArgb(176, 58, 50),   // 朱砂·玄色
             Color.FromArgb(26, 122, 130),   // 孔雀青·杏橘
             Color.FromArgb(36, 148, 120),   // 翡翠·紫丁香
@@ -3042,6 +4032,16 @@ namespace SpaceSimulator
             Color.FromArgb(196, 166, 178),   // 藕花·银灰
             Color.FromArgb(72, 102, 86),   // 松风·玉色
             Color.FromArgb(38, 36, 44),   // 玄墨·金砂
+            Color.FromArgb(38, 62, 72),   // 黛青·素白
+            Color.FromArgb(126, 158, 92),   // 柳绿·墨玄
+            Color.FromArgb(196, 58, 72),   // 绯红·霜白
+            Color.FromArgb(88, 96, 150),   // 青莲·骨白
+            Color.FromArgb(238, 208, 110),   // 鹅黄·墨玄
+            Color.FromArgb(140, 96, 150),   // 紫薇·霜白
+            Color.FromArgb(46, 96, 140),   // 海蓝·玄色
+            Color.FromArgb(190, 92, 58),   // 柿红·玄色
+            Color.FromArgb(96, 110, 120),   // 紫竹·烟灰
+            Color.FromArgb(34, 36, 44),   // 玄墨·银灰
         };
 
         /// <summary>古风双色主题从 Swatches 的哪一格开始。</summary>
@@ -3599,6 +4599,249 @@ namespace SpaceSimulator
             Color.FromArgb(226, 200, 150),   // 潮青·香槟金
             Color.FromArgb(214, 208, 200),   // 潮青·米灰
             Color.FromArgb(226, 214, 190),   // 潮青·燕麦
+            Color.FromArgb(232, 240, 244),   // 霜青·月白
+            Color.FromArgb(222, 230, 214),   // 霜青·玉色
+            Color.FromArgb(222, 214, 146),   // 霜青·松花
+            Color.FromArgb(214, 190, 206),   // 霜青·藕荷
+            Color.FromArgb(240, 196, 200),   // 霜青·桃粉
+            Color.FromArgb(248, 232, 178),   // 霜青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 霜青·香槟金
+            Color.FromArgb(214, 208, 200),   // 霜青·米灰
+            Color.FromArgb(226, 214, 190),   // 霜青·燕麦
+            Color.FromArgb(232, 240, 244),   // 水青·月白
+            Color.FromArgb(222, 230, 214),   // 水青·玉色
+            Color.FromArgb(222, 214, 146),   // 水青·松花
+            Color.FromArgb(214, 190, 206),   // 水青·藕荷
+            Color.FromArgb(240, 196, 200),   // 水青·桃粉
+            Color.FromArgb(248, 232, 178),   // 水青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 水青·香槟金
+            Color.FromArgb(214, 208, 200),   // 水青·米灰
+            Color.FromArgb(226, 214, 190),   // 水青·燕麦
+            Color.FromArgb(232, 240, 244),   // 澄青·月白
+            Color.FromArgb(222, 230, 214),   // 澄青·玉色
+            Color.FromArgb(222, 214, 146),   // 澄青·松花
+            Color.FromArgb(214, 190, 206),   // 澄青·藕荷
+            Color.FromArgb(240, 196, 200),   // 澄青·桃粉
+            Color.FromArgb(248, 232, 178),   // 澄青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 澄青·香槟金
+            Color.FromArgb(214, 208, 200),   // 澄青·米灰
+            Color.FromArgb(226, 214, 190),   // 澄青·燕麦
+            Color.FromArgb(232, 240, 244),   // 天蓝·月白
+            Color.FromArgb(222, 230, 214),   // 天蓝·玉色
+            Color.FromArgb(222, 214, 146),   // 天蓝·松花
+            Color.FromArgb(214, 190, 206),   // 天蓝·藕荷
+            Color.FromArgb(240, 196, 200),   // 天蓝·桃粉
+            Color.FromArgb(248, 232, 178),   // 天蓝·奶油黄
+            Color.FromArgb(226, 200, 150),   // 天蓝·香槟金
+            Color.FromArgb(214, 208, 200),   // 天蓝·米灰
+            Color.FromArgb(226, 214, 190),   // 天蓝·燕麦
+            Color.FromArgb(232, 240, 244),   // 湖青·月白
+            Color.FromArgb(222, 230, 214),   // 湖青·玉色
+            Color.FromArgb(222, 214, 146),   // 湖青·松花
+            Color.FromArgb(214, 190, 206),   // 湖青·藕荷
+            Color.FromArgb(240, 196, 200),   // 湖青·桃粉
+            Color.FromArgb(248, 232, 178),   // 湖青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 湖青·香槟金
+            Color.FromArgb(214, 208, 200),   // 湖青·米灰
+            Color.FromArgb(226, 214, 190),   // 湖青·燕麦
+            Color.FromArgb(232, 240, 244),   // 石黛·月白
+            Color.FromArgb(222, 230, 214),   // 石黛·玉色
+            Color.FromArgb(222, 214, 146),   // 石黛·松花
+            Color.FromArgb(214, 190, 206),   // 石黛·藕荷
+            Color.FromArgb(240, 196, 200),   // 石黛·桃粉
+            Color.FromArgb(248, 232, 178),   // 石黛·奶油黄
+            Color.FromArgb(226, 200, 150),   // 石黛·香槟金
+            Color.FromArgb(214, 208, 200),   // 石黛·米灰
+            Color.FromArgb(226, 214, 190),   // 石黛·燕麦
+            Color.FromArgb(232, 240, 244),   // 青墨·月白
+            Color.FromArgb(222, 230, 214),   // 青墨·玉色
+            Color.FromArgb(222, 214, 146),   // 青墨·松花
+            Color.FromArgb(214, 190, 206),   // 青墨·藕荷
+            Color.FromArgb(240, 196, 200),   // 青墨·桃粉
+            Color.FromArgb(248, 232, 178),   // 青墨·奶油黄
+            Color.FromArgb(226, 200, 150),   // 青墨·香槟金
+            Color.FromArgb(214, 208, 200),   // 青墨·米灰
+            Color.FromArgb(226, 214, 190),   // 青墨·燕麦
+            Color.FromArgb(232, 240, 244),   // 深苍·月白
+            Color.FromArgb(222, 230, 214),   // 深苍·玉色
+            Color.FromArgb(222, 214, 146),   // 深苍·松花
+            Color.FromArgb(214, 190, 206),   // 深苍·藕荷
+            Color.FromArgb(240, 196, 200),   // 深苍·桃粉
+            Color.FromArgb(248, 232, 178),   // 深苍·奶油黄
+            Color.FromArgb(226, 200, 150),   // 深苍·香槟金
+            Color.FromArgb(214, 208, 200),   // 深苍·米灰
+            Color.FromArgb(226, 214, 190),   // 深苍·燕麦
+            Color.FromArgb(232, 240, 244),   // 苍黛·月白
+            Color.FromArgb(222, 230, 214),   // 苍黛·玉色
+            Color.FromArgb(222, 214, 146),   // 苍黛·松花
+            Color.FromArgb(214, 190, 206),   // 苍黛·藕荷
+            Color.FromArgb(240, 196, 200),   // 苍黛·桃粉
+            Color.FromArgb(248, 232, 178),   // 苍黛·奶油黄
+            Color.FromArgb(226, 200, 150),   // 苍黛·香槟金
+            Color.FromArgb(214, 208, 200),   // 苍黛·米灰
+            Color.FromArgb(226, 214, 190),   // 苍黛·燕麦
+            Color.FromArgb(232, 240, 244),   // 烟蓝·月白
+            Color.FromArgb(222, 230, 214),   // 烟蓝·玉色
+            Color.FromArgb(222, 214, 146),   // 烟蓝·松花
+            Color.FromArgb(214, 190, 206),   // 烟蓝·藕荷
+            Color.FromArgb(240, 196, 200),   // 烟蓝·桃粉
+            Color.FromArgb(248, 232, 178),   // 烟蓝·奶油黄
+            Color.FromArgb(226, 200, 150),   // 烟蓝·香槟金
+            Color.FromArgb(214, 208, 200),   // 烟蓝·米灰
+            Color.FromArgb(226, 214, 190),   // 烟蓝·燕麦
+            Color.FromArgb(232, 240, 244),   // 蓝灰·月白
+            Color.FromArgb(222, 230, 214),   // 蓝灰·玉色
+            Color.FromArgb(222, 214, 146),   // 蓝灰·松花
+            Color.FromArgb(214, 190, 206),   // 蓝灰·藕荷
+            Color.FromArgb(240, 196, 200),   // 蓝灰·桃粉
+            Color.FromArgb(248, 232, 178),   // 蓝灰·奶油黄
+            Color.FromArgb(226, 200, 150),   // 蓝灰·香槟金
+            Color.FromArgb(214, 208, 200),   // 蓝灰·米灰
+            Color.FromArgb(226, 214, 190),   // 蓝灰·燕麦
+            Color.FromArgb(232, 240, 244),   // 静青·月白
+            Color.FromArgb(222, 230, 214),   // 静青·玉色
+            Color.FromArgb(222, 214, 146),   // 静青·松花
+            Color.FromArgb(214, 190, 206),   // 静青·藕荷
+            Color.FromArgb(240, 196, 200),   // 静青·桃粉
+            Color.FromArgb(248, 232, 178),   // 静青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 静青·香槟金
+            Color.FromArgb(214, 208, 200),   // 静青·米灰
+            Color.FromArgb(226, 214, 190),   // 静青·燕麦
+            Color.FromArgb(232, 240, 244),   // 幽黛·月白
+            Color.FromArgb(222, 230, 214),   // 幽黛·玉色
+            Color.FromArgb(222, 214, 146),   // 幽黛·松花
+            Color.FromArgb(214, 190, 206),   // 幽黛·藕荷
+            Color.FromArgb(240, 196, 200),   // 幽黛·桃粉
+            Color.FromArgb(248, 232, 178),   // 幽黛·奶油黄
+            Color.FromArgb(226, 200, 150),   // 幽黛·香槟金
+            Color.FromArgb(214, 208, 200),   // 幽黛·米灰
+            Color.FromArgb(226, 214, 190),   // 幽黛·燕麦
+            Color.FromArgb(232, 240, 244),   // 海蓝·月白
+            Color.FromArgb(222, 230, 214),   // 海蓝·玉色
+            Color.FromArgb(222, 214, 146),   // 海蓝·松花
+            Color.FromArgb(214, 190, 206),   // 海蓝·藕荷
+            Color.FromArgb(240, 196, 200),   // 海蓝·桃粉
+            Color.FromArgb(248, 232, 178),   // 海蓝·奶油黄
+            Color.FromArgb(226, 200, 150),   // 海蓝·香槟金
+            Color.FromArgb(214, 208, 200),   // 海蓝·米灰
+            Color.FromArgb(226, 214, 190),   // 海蓝·燕麦
+            Color.FromArgb(232, 240, 244),   // 涛青·月白
+            Color.FromArgb(222, 230, 214),   // 涛青·玉色
+            Color.FromArgb(222, 214, 146),   // 涛青·松花
+            Color.FromArgb(214, 190, 206),   // 涛青·藕荷
+            Color.FromArgb(240, 196, 200),   // 涛青·桃粉
+            Color.FromArgb(248, 232, 178),   // 涛青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 涛青·香槟金
+            Color.FromArgb(214, 208, 200),   // 涛青·米灰
+            Color.FromArgb(226, 214, 190),   // 涛青·燕麦
+            Color.FromArgb(232, 240, 244),   // 沉青·月白
+            Color.FromArgb(222, 230, 214),   // 沉青·玉色
+            Color.FromArgb(222, 214, 146),   // 沉青·松花
+            Color.FromArgb(214, 190, 206),   // 沉青·藕荷
+            Color.FromArgb(240, 196, 200),   // 沉青·桃粉
+            Color.FromArgb(248, 232, 178),   // 沉青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 沉青·香槟金
+            Color.FromArgb(214, 208, 200),   // 沉青·米灰
+            Color.FromArgb(226, 214, 190),   // 沉青·燕麦
+            Color.FromArgb(232, 240, 244),   // 素青·月白
+            Color.FromArgb(222, 230, 214),   // 素青·玉色
+            Color.FromArgb(222, 214, 146),   // 素青·松花
+            Color.FromArgb(214, 190, 206),   // 素青·藕荷
+            Color.FromArgb(240, 196, 200),   // 素青·桃粉
+            Color.FromArgb(248, 232, 178),   // 素青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 素青·香槟金
+            Color.FromArgb(214, 208, 200),   // 素青·米灰
+            Color.FromArgb(226, 214, 190),   // 素青·燕麦
+            Color.FromArgb(232, 240, 244),   // 寒蓝·月白
+            Color.FromArgb(222, 230, 214),   // 寒蓝·玉色
+            Color.FromArgb(222, 214, 146),   // 寒蓝·松花
+            Color.FromArgb(214, 190, 206),   // 寒蓝·藕荷
+            Color.FromArgb(240, 196, 200),   // 寒蓝·桃粉
+            Color.FromArgb(248, 232, 178),   // 寒蓝·奶油黄
+            Color.FromArgb(226, 200, 150),   // 寒蓝·香槟金
+            Color.FromArgb(214, 208, 200),   // 寒蓝·米灰
+            Color.FromArgb(226, 214, 190),   // 寒蓝·燕麦
+            Color.FromArgb(232, 240, 244),   // 沁蓝·月白
+            Color.FromArgb(222, 230, 214),   // 沁蓝·玉色
+            Color.FromArgb(222, 214, 146),   // 沁蓝·松花
+            Color.FromArgb(214, 190, 206),   // 沁蓝·藕荷
+            Color.FromArgb(240, 196, 200),   // 沁蓝·桃粉
+            Color.FromArgb(248, 232, 178),   // 沁蓝·奶油黄
+            Color.FromArgb(226, 200, 150),   // 沁蓝·香槟金
+            Color.FromArgb(214, 208, 200),   // 沁蓝·米灰
+            Color.FromArgb(226, 214, 190),   // 沁蓝·燕麦
+            Color.FromArgb(232, 240, 244),   // 霁蓝·月白
+            Color.FromArgb(222, 230, 214),   // 霁蓝·玉色
+            Color.FromArgb(222, 214, 146),   // 霁蓝·松花
+            Color.FromArgb(214, 190, 206),   // 霁蓝·藕荷
+            Color.FromArgb(240, 196, 200),   // 霁蓝·桃粉
+            Color.FromArgb(248, 232, 178),   // 霁蓝·奶油黄
+            Color.FromArgb(226, 200, 150),   // 霁蓝·香槟金
+            Color.FromArgb(214, 208, 200),   // 霁蓝·米灰
+            Color.FromArgb(226, 214, 190),   // 霁蓝·燕麦
+            Color.FromArgb(232, 240, 244),   // 天碧·月白
+            Color.FromArgb(222, 230, 214),   // 天碧·玉色
+            Color.FromArgb(222, 214, 146),   // 天碧·松花
+            Color.FromArgb(214, 190, 206),   // 天碧·藕荷
+            Color.FromArgb(240, 196, 200),   // 天碧·桃粉
+            Color.FromArgb(248, 232, 178),   // 天碧·奶油黄
+            Color.FromArgb(226, 200, 150),   // 天碧·香槟金
+            Color.FromArgb(214, 208, 200),   // 天碧·米灰
+            Color.FromArgb(226, 214, 190),   // 天碧·燕麦
+            Color.FromArgb(232, 240, 244),   // 碧青·月白
+            Color.FromArgb(222, 230, 214),   // 碧青·玉色
+            Color.FromArgb(222, 214, 146),   // 碧青·松花
+            Color.FromArgb(214, 190, 206),   // 碧青·藕荷
+            Color.FromArgb(240, 196, 200),   // 碧青·桃粉
+            Color.FromArgb(248, 232, 178),   // 碧青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 碧青·香槟金
+            Color.FromArgb(214, 208, 200),   // 碧青·米灰
+            Color.FromArgb(226, 214, 190),   // 碧青·燕麦
+            Color.FromArgb(232, 240, 244),   // 砚青·月白
+            Color.FromArgb(222, 230, 214),   // 砚青·玉色
+            Color.FromArgb(222, 214, 146),   // 砚青·松花
+            Color.FromArgb(214, 190, 206),   // 砚青·藕荷
+            Color.FromArgb(240, 196, 200),   // 砚青·桃粉
+            Color.FromArgb(248, 232, 178),   // 砚青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 砚青·香槟金
+            Color.FromArgb(214, 208, 200),   // 砚青·米灰
+            Color.FromArgb(226, 214, 190),   // 砚青·燕麦
+            Color.FromArgb(232, 240, 244),   // 冷蓝·月白
+            Color.FromArgb(222, 230, 214),   // 冷蓝·玉色
+            Color.FromArgb(222, 214, 146),   // 冷蓝·松花
+            Color.FromArgb(214, 190, 206),   // 冷蓝·藕荷
+            Color.FromArgb(240, 196, 200),   // 冷蓝·桃粉
+            Color.FromArgb(248, 232, 178),   // 冷蓝·奶油黄
+            Color.FromArgb(226, 200, 150),   // 冷蓝·香槟金
+            Color.FromArgb(214, 208, 200),   // 冷蓝·米灰
+            Color.FromArgb(226, 214, 190),   // 冷蓝·燕麦
+            Color.FromArgb(232, 240, 244),   // 秋青·月白
+            Color.FromArgb(222, 230, 214),   // 秋青·玉色
+            Color.FromArgb(222, 214, 146),   // 秋青·松花
+            Color.FromArgb(214, 190, 206),   // 秋青·藕荷
+            Color.FromArgb(240, 196, 200),   // 秋青·桃粉
+            Color.FromArgb(248, 232, 178),   // 秋青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 秋青·香槟金
+            Color.FromArgb(214, 208, 200),   // 秋青·米灰
+            Color.FromArgb(226, 214, 190),   // 秋青·燕麦
+            Color.FromArgb(232, 240, 244),   // 云蓝·月白
+            Color.FromArgb(222, 230, 214),   // 云蓝·玉色
+            Color.FromArgb(222, 214, 146),   // 云蓝·松花
+            Color.FromArgb(214, 190, 206),   // 云蓝·藕荷
+            Color.FromArgb(240, 196, 200),   // 云蓝·桃粉
+            Color.FromArgb(248, 232, 178),   // 云蓝·奶油黄
+            Color.FromArgb(226, 200, 150),   // 云蓝·香槟金
+            Color.FromArgb(214, 208, 200),   // 云蓝·米灰
+            Color.FromArgb(226, 214, 190),   // 云蓝·燕麦
+            Color.FromArgb(232, 240, 244),   // 露蓝·月白
+            Color.FromArgb(222, 230, 214),   // 露蓝·玉色
+            Color.FromArgb(222, 214, 146),   // 露蓝·松花
+            Color.FromArgb(214, 190, 206),   // 露蓝·藕荷
+            Color.FromArgb(240, 196, 200),   // 露蓝·桃粉
+            Color.FromArgb(248, 232, 178),   // 露蓝·奶油黄
+            Color.FromArgb(226, 200, 150),   // 露蓝·香槟金
+            Color.FromArgb(214, 208, 200),   // 露蓝·米灰
+            Color.FromArgb(226, 214, 190),   // 露蓝·燕麦
             Color.FromArgb(232, 240, 244),   // 松针墨绿·月白
             Color.FromArgb(222, 230, 214),   // 松针墨绿·玉色
             Color.FromArgb(222, 214, 146),   // 松针墨绿·松花
@@ -4022,6 +5265,195 @@ namespace SpaceSimulator
             Color.FromArgb(226, 200, 150),   // 苔灰·香槟金
             Color.FromArgb(214, 208, 200),   // 苔灰·米灰
             Color.FromArgb(226, 214, 190),   // 苔灰·燕麦
+            Color.FromArgb(232, 240, 244),   // 松青·月白
+            Color.FromArgb(222, 230, 214),   // 松青·玉色
+            Color.FromArgb(222, 214, 146),   // 松青·松花
+            Color.FromArgb(214, 190, 206),   // 松青·藕荷
+            Color.FromArgb(240, 196, 200),   // 松青·桃粉
+            Color.FromArgb(248, 232, 178),   // 松青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 松青·香槟金
+            Color.FromArgb(214, 208, 200),   // 松青·米灰
+            Color.FromArgb(226, 214, 190),   // 松青·燕麦
+            Color.FromArgb(232, 240, 244),   // 杉青·月白
+            Color.FromArgb(222, 230, 214),   // 杉青·玉色
+            Color.FromArgb(222, 214, 146),   // 杉青·松花
+            Color.FromArgb(214, 190, 206),   // 杉青·藕荷
+            Color.FromArgb(240, 196, 200),   // 杉青·桃粉
+            Color.FromArgb(248, 232, 178),   // 杉青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 杉青·香槟金
+            Color.FromArgb(214, 208, 200),   // 杉青·米灰
+            Color.FromArgb(226, 214, 190),   // 杉青·燕麦
+            Color.FromArgb(232, 240, 244),   // 柳青·月白
+            Color.FromArgb(222, 230, 214),   // 柳青·玉色
+            Color.FromArgb(222, 214, 146),   // 柳青·松花
+            Color.FromArgb(214, 190, 206),   // 柳青·藕荷
+            Color.FromArgb(240, 196, 200),   // 柳青·桃粉
+            Color.FromArgb(248, 232, 178),   // 柳青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 柳青·香槟金
+            Color.FromArgb(214, 208, 200),   // 柳青·米灰
+            Color.FromArgb(226, 214, 190),   // 柳青·燕麦
+            Color.FromArgb(232, 240, 244),   // 豆青·月白
+            Color.FromArgb(222, 230, 214),   // 豆青·玉色
+            Color.FromArgb(222, 214, 146),   // 豆青·松花
+            Color.FromArgb(214, 190, 206),   // 豆青·藕荷
+            Color.FromArgb(240, 196, 200),   // 豆青·桃粉
+            Color.FromArgb(248, 232, 178),   // 豆青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 豆青·香槟金
+            Color.FromArgb(214, 208, 200),   // 豆青·米灰
+            Color.FromArgb(226, 214, 190),   // 豆青·燕麦
+            Color.FromArgb(232, 240, 244),   // 茶青·月白
+            Color.FromArgb(222, 230, 214),   // 茶青·玉色
+            Color.FromArgb(222, 214, 146),   // 茶青·松花
+            Color.FromArgb(214, 190, 206),   // 茶青·藕荷
+            Color.FromArgb(240, 196, 200),   // 茶青·桃粉
+            Color.FromArgb(248, 232, 178),   // 茶青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 茶青·香槟金
+            Color.FromArgb(214, 208, 200),   // 茶青·米灰
+            Color.FromArgb(226, 214, 190),   // 茶青·燕麦
+            Color.FromArgb(232, 240, 244),   // 葱青·月白
+            Color.FromArgb(222, 230, 214),   // 葱青·玉色
+            Color.FromArgb(222, 214, 146),   // 葱青·松花
+            Color.FromArgb(214, 190, 206),   // 葱青·藕荷
+            Color.FromArgb(240, 196, 200),   // 葱青·桃粉
+            Color.FromArgb(248, 232, 178),   // 葱青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 葱青·香槟金
+            Color.FromArgb(214, 208, 200),   // 葱青·米灰
+            Color.FromArgb(226, 214, 190),   // 葱青·燕麦
+            Color.FromArgb(232, 240, 244),   // 竹翠·月白
+            Color.FromArgb(222, 230, 214),   // 竹翠·玉色
+            Color.FromArgb(222, 214, 146),   // 竹翠·松花
+            Color.FromArgb(214, 190, 206),   // 竹翠·藕荷
+            Color.FromArgb(240, 196, 200),   // 竹翠·桃粉
+            Color.FromArgb(248, 232, 178),   // 竹翠·奶油黄
+            Color.FromArgb(226, 200, 150),   // 竹翠·香槟金
+            Color.FromArgb(214, 208, 200),   // 竹翠·米灰
+            Color.FromArgb(226, 214, 190),   // 竹翠·燕麦
+            Color.FromArgb(232, 240, 244),   // 翠绿·月白
+            Color.FromArgb(222, 230, 214),   // 翠绿·玉色
+            Color.FromArgb(222, 214, 146),   // 翠绿·松花
+            Color.FromArgb(214, 190, 206),   // 翠绿·藕荷
+            Color.FromArgb(240, 196, 200),   // 翠绿·桃粉
+            Color.FromArgb(248, 232, 178),   // 翠绿·奶油黄
+            Color.FromArgb(226, 200, 150),   // 翠绿·香槟金
+            Color.FromArgb(214, 208, 200),   // 翠绿·米灰
+            Color.FromArgb(226, 214, 190),   // 翠绿·燕麦
+            Color.FromArgb(232, 240, 244),   // 浅翠·月白
+            Color.FromArgb(222, 230, 214),   // 浅翠·玉色
+            Color.FromArgb(222, 214, 146),   // 浅翠·松花
+            Color.FromArgb(214, 190, 206),   // 浅翠·藕荷
+            Color.FromArgb(240, 196, 200),   // 浅翠·桃粉
+            Color.FromArgb(248, 232, 178),   // 浅翠·奶油黄
+            Color.FromArgb(226, 200, 150),   // 浅翠·香槟金
+            Color.FromArgb(214, 208, 200),   // 浅翠·米灰
+            Color.FromArgb(226, 214, 190),   // 浅翠·燕麦
+            Color.FromArgb(232, 240, 244),   // 春碧·月白
+            Color.FromArgb(222, 230, 214),   // 春碧·玉色
+            Color.FromArgb(222, 214, 146),   // 春碧·松花
+            Color.FromArgb(214, 190, 206),   // 春碧·藕荷
+            Color.FromArgb(240, 196, 200),   // 春碧·桃粉
+            Color.FromArgb(248, 232, 178),   // 春碧·奶油黄
+            Color.FromArgb(226, 200, 150),   // 春碧·香槟金
+            Color.FromArgb(214, 208, 200),   // 春碧·米灰
+            Color.FromArgb(226, 214, 190),   // 春碧·燕麦
+            Color.FromArgb(232, 240, 244),   // 新碧·月白
+            Color.FromArgb(222, 230, 214),   // 新碧·玉色
+            Color.FromArgb(222, 214, 146),   // 新碧·松花
+            Color.FromArgb(214, 190, 206),   // 新碧·藕荷
+            Color.FromArgb(240, 196, 200),   // 新碧·桃粉
+            Color.FromArgb(248, 232, 178),   // 新碧·奶油黄
+            Color.FromArgb(226, 200, 150),   // 新碧·香槟金
+            Color.FromArgb(214, 208, 200),   // 新碧·米灰
+            Color.FromArgb(226, 214, 190),   // 新碧·燕麦
+            Color.FromArgb(232, 240, 244),   // 芦青·月白
+            Color.FromArgb(222, 230, 214),   // 芦青·玉色
+            Color.FromArgb(222, 214, 146),   // 芦青·松花
+            Color.FromArgb(214, 190, 206),   // 芦青·藕荷
+            Color.FromArgb(240, 196, 200),   // 芦青·桃粉
+            Color.FromArgb(248, 232, 178),   // 芦青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 芦青·香槟金
+            Color.FromArgb(214, 208, 200),   // 芦青·米灰
+            Color.FromArgb(226, 214, 190),   // 芦青·燕麦
+            Color.FromArgb(232, 240, 244),   // 苇翠·月白
+            Color.FromArgb(222, 230, 214),   // 苇翠·玉色
+            Color.FromArgb(222, 214, 146),   // 苇翠·松花
+            Color.FromArgb(214, 190, 206),   // 苇翠·藕荷
+            Color.FromArgb(240, 196, 200),   // 苇翠·桃粉
+            Color.FromArgb(248, 232, 178),   // 苇翠·奶油黄
+            Color.FromArgb(226, 200, 150),   // 苇翠·香槟金
+            Color.FromArgb(214, 208, 200),   // 苇翠·米灰
+            Color.FromArgb(226, 214, 190),   // 苇翠·燕麦
+            Color.FromArgb(232, 240, 244),   // 蕨青·月白
+            Color.FromArgb(222, 230, 214),   // 蕨青·玉色
+            Color.FromArgb(222, 214, 146),   // 蕨青·松花
+            Color.FromArgb(214, 190, 206),   // 蕨青·藕荷
+            Color.FromArgb(240, 196, 200),   // 蕨青·桃粉
+            Color.FromArgb(248, 232, 178),   // 蕨青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 蕨青·香槟金
+            Color.FromArgb(214, 208, 200),   // 蕨青·米灰
+            Color.FromArgb(226, 214, 190),   // 蕨青·燕麦
+            Color.FromArgb(232, 240, 244),   // 桉青·月白
+            Color.FromArgb(222, 230, 214),   // 桉青·玉色
+            Color.FromArgb(222, 214, 146),   // 桉青·松花
+            Color.FromArgb(214, 190, 206),   // 桉青·藕荷
+            Color.FromArgb(240, 196, 200),   // 桉青·桃粉
+            Color.FromArgb(248, 232, 178),   // 桉青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 桉青·香槟金
+            Color.FromArgb(214, 208, 200),   // 桉青·米灰
+            Color.FromArgb(226, 214, 190),   // 桉青·燕麦
+            Color.FromArgb(232, 240, 244),   // 苹果青·月白
+            Color.FromArgb(222, 230, 214),   // 苹果青·玉色
+            Color.FromArgb(222, 214, 146),   // 苹果青·松花
+            Color.FromArgb(214, 190, 206),   // 苹果青·藕荷
+            Color.FromArgb(240, 196, 200),   // 苹果青·桃粉
+            Color.FromArgb(248, 232, 178),   // 苹果青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 苹果青·香槟金
+            Color.FromArgb(214, 208, 200),   // 苹果青·米灰
+            Color.FromArgb(226, 214, 190),   // 苹果青·燕麦
+            Color.FromArgb(232, 240, 244),   // 抹茶绿·月白
+            Color.FromArgb(222, 230, 214),   // 抹茶绿·玉色
+            Color.FromArgb(222, 214, 146),   // 抹茶绿·松花
+            Color.FromArgb(214, 190, 206),   // 抹茶绿·藕荷
+            Color.FromArgb(240, 196, 200),   // 抹茶绿·桃粉
+            Color.FromArgb(248, 232, 178),   // 抹茶绿·奶油黄
+            Color.FromArgb(226, 200, 150),   // 抹茶绿·香槟金
+            Color.FromArgb(214, 208, 200),   // 抹茶绿·米灰
+            Color.FromArgb(226, 214, 190),   // 抹茶绿·燕麦
+            Color.FromArgb(232, 240, 244),   // 草青·月白
+            Color.FromArgb(222, 230, 214),   // 草青·玉色
+            Color.FromArgb(222, 214, 146),   // 草青·松花
+            Color.FromArgb(214, 190, 206),   // 草青·藕荷
+            Color.FromArgb(240, 196, 200),   // 草青·桃粉
+            Color.FromArgb(248, 232, 178),   // 草青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 草青·香槟金
+            Color.FromArgb(214, 208, 200),   // 草青·米灰
+            Color.FromArgb(226, 214, 190),   // 草青·燕麦
+            Color.FromArgb(232, 240, 244),   // 嫩青·月白
+            Color.FromArgb(222, 230, 214),   // 嫩青·玉色
+            Color.FromArgb(222, 214, 146),   // 嫩青·松花
+            Color.FromArgb(214, 190, 206),   // 嫩青·藕荷
+            Color.FromArgb(240, 196, 200),   // 嫩青·桃粉
+            Color.FromArgb(248, 232, 178),   // 嫩青·奶油黄
+            Color.FromArgb(226, 200, 150),   // 嫩青·香槟金
+            Color.FromArgb(214, 208, 200),   // 嫩青·米灰
+            Color.FromArgb(226, 214, 190),   // 嫩青·燕麦
+            Color.FromArgb(232, 240, 244),   // 苔碧·月白
+            Color.FromArgb(222, 230, 214),   // 苔碧·玉色
+            Color.FromArgb(222, 214, 146),   // 苔碧·松花
+            Color.FromArgb(214, 190, 206),   // 苔碧·藕荷
+            Color.FromArgb(240, 196, 200),   // 苔碧·桃粉
+            Color.FromArgb(248, 232, 178),   // 苔碧·奶油黄
+            Color.FromArgb(226, 200, 150),   // 苔碧·香槟金
+            Color.FromArgb(214, 208, 200),   // 苔碧·米灰
+            Color.FromArgb(226, 214, 190),   // 苔碧·燕麦
+            Color.FromArgb(232, 240, 244),   // 苍碧·月白
+            Color.FromArgb(222, 230, 214),   // 苍碧·玉色
+            Color.FromArgb(222, 214, 146),   // 苍碧·松花
+            Color.FromArgb(214, 190, 206),   // 苍碧·藕荷
+            Color.FromArgb(240, 196, 200),   // 苍碧·桃粉
+            Color.FromArgb(248, 232, 178),   // 苍碧·奶油黄
+            Color.FromArgb(226, 200, 150),   // 苍碧·香槟金
+            Color.FromArgb(214, 208, 200),   // 苍碧·米灰
+            Color.FromArgb(226, 214, 190),   // 苍碧·燕麦
             Color.FromArgb(232, 240, 244),   // 酒红·月白
             Color.FromArgb(222, 230, 214),   // 酒红·玉色
             Color.FromArgb(222, 214, 146),   // 酒红·松花
@@ -4391,6 +5823,168 @@ namespace SpaceSimulator
             Color.FromArgb(226, 200, 150),   // 缇色·香槟金
             Color.FromArgb(214, 208, 200),   // 缇色·米灰
             Color.FromArgb(226, 214, 190),   // 缇色·燕麦
+            Color.FromArgb(232, 240, 244),   // 杏粉·月白
+            Color.FromArgb(222, 230, 214),   // 杏粉·玉色
+            Color.FromArgb(222, 214, 146),   // 杏粉·松花
+            Color.FromArgb(214, 190, 206),   // 杏粉·藕荷
+            Color.FromArgb(240, 196, 200),   // 杏粉·桃粉
+            Color.FromArgb(248, 232, 178),   // 杏粉·奶油黄
+            Color.FromArgb(226, 200, 150),   // 杏粉·香槟金
+            Color.FromArgb(214, 208, 200),   // 杏粉·米灰
+            Color.FromArgb(226, 214, 190),   // 杏粉·燕麦
+            Color.FromArgb(232, 240, 244),   // 樱红·月白
+            Color.FromArgb(222, 230, 214),   // 樱红·玉色
+            Color.FromArgb(222, 214, 146),   // 樱红·松花
+            Color.FromArgb(214, 190, 206),   // 樱红·藕荷
+            Color.FromArgb(240, 196, 200),   // 樱红·桃粉
+            Color.FromArgb(248, 232, 178),   // 樱红·奶油黄
+            Color.FromArgb(226, 200, 150),   // 樱红·香槟金
+            Color.FromArgb(214, 208, 200),   // 樱红·米灰
+            Color.FromArgb(226, 214, 190),   // 樱红·燕麦
+            Color.FromArgb(232, 240, 244),   // 玫粉·月白
+            Color.FromArgb(222, 230, 214),   // 玫粉·玉色
+            Color.FromArgb(222, 214, 146),   // 玫粉·松花
+            Color.FromArgb(214, 190, 206),   // 玫粉·藕荷
+            Color.FromArgb(240, 196, 200),   // 玫粉·桃粉
+            Color.FromArgb(248, 232, 178),   // 玫粉·奶油黄
+            Color.FromArgb(226, 200, 150),   // 玫粉·香槟金
+            Color.FromArgb(214, 208, 200),   // 玫粉·米灰
+            Color.FromArgb(226, 214, 190),   // 玫粉·燕麦
+            Color.FromArgb(232, 240, 244),   // 珊瑚橘·月白
+            Color.FromArgb(222, 230, 214),   // 珊瑚橘·玉色
+            Color.FromArgb(222, 214, 146),   // 珊瑚橘·松花
+            Color.FromArgb(214, 190, 206),   // 珊瑚橘·藕荷
+            Color.FromArgb(240, 196, 200),   // 珊瑚橘·桃粉
+            Color.FromArgb(248, 232, 178),   // 珊瑚橘·奶油黄
+            Color.FromArgb(226, 200, 150),   // 珊瑚橘·香槟金
+            Color.FromArgb(214, 208, 200),   // 珊瑚橘·米灰
+            Color.FromArgb(226, 214, 190),   // 珊瑚橘·燕麦
+            Color.FromArgb(232, 240, 244),   // 柿红·月白
+            Color.FromArgb(222, 230, 214),   // 柿红·玉色
+            Color.FromArgb(222, 214, 146),   // 柿红·松花
+            Color.FromArgb(214, 190, 206),   // 柿红·藕荷
+            Color.FromArgb(240, 196, 200),   // 柿红·桃粉
+            Color.FromArgb(248, 232, 178),   // 柿红·奶油黄
+            Color.FromArgb(226, 200, 150),   // 柿红·香槟金
+            Color.FromArgb(214, 208, 200),   // 柿红·米灰
+            Color.FromArgb(226, 214, 190),   // 柿红·燕麦
+            Color.FromArgb(232, 240, 244),   // 枣泥·月白
+            Color.FromArgb(222, 230, 214),   // 枣泥·玉色
+            Color.FromArgb(222, 214, 146),   // 枣泥·松花
+            Color.FromArgb(214, 190, 206),   // 枣泥·藕荷
+            Color.FromArgb(240, 196, 200),   // 枣泥·桃粉
+            Color.FromArgb(248, 232, 178),   // 枣泥·奶油黄
+            Color.FromArgb(226, 200, 150),   // 枣泥·香槟金
+            Color.FromArgb(214, 208, 200),   // 枣泥·米灰
+            Color.FromArgb(226, 214, 190),   // 枣泥·燕麦
+            Color.FromArgb(232, 240, 244),   // 酒玫·月白
+            Color.FromArgb(222, 230, 214),   // 酒玫·玉色
+            Color.FromArgb(222, 214, 146),   // 酒玫·松花
+            Color.FromArgb(214, 190, 206),   // 酒玫·藕荷
+            Color.FromArgb(240, 196, 200),   // 酒玫·桃粉
+            Color.FromArgb(248, 232, 178),   // 酒玫·奶油黄
+            Color.FromArgb(226, 200, 150),   // 酒玫·香槟金
+            Color.FromArgb(214, 208, 200),   // 酒玫·米灰
+            Color.FromArgb(226, 214, 190),   // 酒玫·燕麦
+            Color.FromArgb(232, 240, 244),   // 胭脂赤·月白
+            Color.FromArgb(222, 230, 214),   // 胭脂赤·玉色
+            Color.FromArgb(222, 214, 146),   // 胭脂赤·松花
+            Color.FromArgb(214, 190, 206),   // 胭脂赤·藕荷
+            Color.FromArgb(240, 196, 200),   // 胭脂赤·桃粉
+            Color.FromArgb(248, 232, 178),   // 胭脂赤·奶油黄
+            Color.FromArgb(226, 200, 150),   // 胭脂赤·香槟金
+            Color.FromArgb(214, 208, 200),   // 胭脂赤·米灰
+            Color.FromArgb(226, 214, 190),   // 胭脂赤·燕麦
+            Color.FromArgb(232, 240, 244),   // 海棠粉·月白
+            Color.FromArgb(222, 230, 214),   // 海棠粉·玉色
+            Color.FromArgb(222, 214, 146),   // 海棠粉·松花
+            Color.FromArgb(214, 190, 206),   // 海棠粉·藕荷
+            Color.FromArgb(240, 196, 200),   // 海棠粉·桃粉
+            Color.FromArgb(248, 232, 178),   // 海棠粉·奶油黄
+            Color.FromArgb(226, 200, 150),   // 海棠粉·香槟金
+            Color.FromArgb(214, 208, 200),   // 海棠粉·米灰
+            Color.FromArgb(226, 214, 190),   // 海棠粉·燕麦
+            Color.FromArgb(232, 240, 244),   // 桃夭·月白
+            Color.FromArgb(222, 230, 214),   // 桃夭·玉色
+            Color.FromArgb(222, 214, 146),   // 桃夭·松花
+            Color.FromArgb(214, 190, 206),   // 桃夭·藕荷
+            Color.FromArgb(240, 196, 200),   // 桃夭·桃粉
+            Color.FromArgb(248, 232, 178),   // 桃夭·奶油黄
+            Color.FromArgb(226, 200, 150),   // 桃夭·香槟金
+            Color.FromArgb(214, 208, 200),   // 桃夭·米灰
+            Color.FromArgb(226, 214, 190),   // 桃夭·燕麦
+            Color.FromArgb(232, 240, 244),   // 榴红·月白
+            Color.FromArgb(222, 230, 214),   // 榴红·玉色
+            Color.FromArgb(222, 214, 146),   // 榴红·松花
+            Color.FromArgb(214, 190, 206),   // 榴红·藕荷
+            Color.FromArgb(240, 196, 200),   // 榴红·桃粉
+            Color.FromArgb(248, 232, 178),   // 榴红·奶油黄
+            Color.FromArgb(226, 200, 150),   // 榴红·香槟金
+            Color.FromArgb(214, 208, 200),   // 榴红·米灰
+            Color.FromArgb(226, 214, 190),   // 榴红·燕麦
+            Color.FromArgb(232, 240, 244),   // 赤樱·月白
+            Color.FromArgb(222, 230, 214),   // 赤樱·玉色
+            Color.FromArgb(222, 214, 146),   // 赤樱·松花
+            Color.FromArgb(214, 190, 206),   // 赤樱·藕荷
+            Color.FromArgb(240, 196, 200),   // 赤樱·桃粉
+            Color.FromArgb(248, 232, 178),   // 赤樱·奶油黄
+            Color.FromArgb(226, 200, 150),   // 赤樱·香槟金
+            Color.FromArgb(214, 208, 200),   // 赤樱·米灰
+            Color.FromArgb(226, 214, 190),   // 赤樱·燕麦
+            Color.FromArgb(232, 240, 244),   // 茜粉·月白
+            Color.FromArgb(222, 230, 214),   // 茜粉·玉色
+            Color.FromArgb(222, 214, 146),   // 茜粉·松花
+            Color.FromArgb(214, 190, 206),   // 茜粉·藕荷
+            Color.FromArgb(240, 196, 200),   // 茜粉·桃粉
+            Color.FromArgb(248, 232, 178),   // 茜粉·奶油黄
+            Color.FromArgb(226, 200, 150),   // 茜粉·香槟金
+            Color.FromArgb(214, 208, 200),   // 茜粉·米灰
+            Color.FromArgb(226, 214, 190),   // 茜粉·燕麦
+            Color.FromArgb(232, 240, 244),   // 绯桃·月白
+            Color.FromArgb(222, 230, 214),   // 绯桃·玉色
+            Color.FromArgb(222, 214, 146),   // 绯桃·松花
+            Color.FromArgb(214, 190, 206),   // 绯桃·藕荷
+            Color.FromArgb(240, 196, 200),   // 绯桃·桃粉
+            Color.FromArgb(248, 232, 178),   // 绯桃·奶油黄
+            Color.FromArgb(226, 200, 150),   // 绯桃·香槟金
+            Color.FromArgb(214, 208, 200),   // 绯桃·米灰
+            Color.FromArgb(226, 214, 190),   // 绯桃·燕麦
+            Color.FromArgb(232, 240, 244),   // 红檀·月白
+            Color.FromArgb(222, 230, 214),   // 红檀·玉色
+            Color.FromArgb(222, 214, 146),   // 红檀·松花
+            Color.FromArgb(214, 190, 206),   // 红檀·藕荷
+            Color.FromArgb(240, 196, 200),   // 红檀·桃粉
+            Color.FromArgb(248, 232, 178),   // 红檀·奶油黄
+            Color.FromArgb(226, 200, 150),   // 红檀·香槟金
+            Color.FromArgb(214, 208, 200),   // 红檀·米灰
+            Color.FromArgb(226, 214, 190),   // 红檀·燕麦
+            Color.FromArgb(232, 240, 244),   // 绛桃·月白
+            Color.FromArgb(222, 230, 214),   // 绛桃·玉色
+            Color.FromArgb(222, 214, 146),   // 绛桃·松花
+            Color.FromArgb(214, 190, 206),   // 绛桃·藕荷
+            Color.FromArgb(240, 196, 200),   // 绛桃·桃粉
+            Color.FromArgb(248, 232, 178),   // 绛桃·奶油黄
+            Color.FromArgb(226, 200, 150),   // 绛桃·香槟金
+            Color.FromArgb(214, 208, 200),   // 绛桃·米灰
+            Color.FromArgb(226, 214, 190),   // 绛桃·燕麦
+            Color.FromArgb(232, 240, 244),   // 朱槿·月白
+            Color.FromArgb(222, 230, 214),   // 朱槿·玉色
+            Color.FromArgb(222, 214, 146),   // 朱槿·松花
+            Color.FromArgb(214, 190, 206),   // 朱槿·藕荷
+            Color.FromArgb(240, 196, 200),   // 朱槿·桃粉
+            Color.FromArgb(248, 232, 178),   // 朱槿·奶油黄
+            Color.FromArgb(226, 200, 150),   // 朱槿·香槟金
+            Color.FromArgb(214, 208, 200),   // 朱槿·米灰
+            Color.FromArgb(226, 214, 190),   // 朱槿·燕麦
+            Color.FromArgb(232, 240, 244),   // 藕红·月白
+            Color.FromArgb(222, 230, 214),   // 藕红·玉色
+            Color.FromArgb(222, 214, 146),   // 藕红·松花
+            Color.FromArgb(214, 190, 206),   // 藕红·藕荷
+            Color.FromArgb(240, 196, 200),   // 藕红·桃粉
+            Color.FromArgb(248, 232, 178),   // 藕红·奶油黄
+            Color.FromArgb(226, 200, 150),   // 藕红·香槟金
+            Color.FromArgb(214, 208, 200),   // 藕红·米灰
+            Color.FromArgb(226, 214, 190),   // 藕红·燕麦
             Color.FromArgb(232, 240, 244),   // 紫棠·月白
             Color.FromArgb(222, 230, 214),   // 紫棠·玉色
             Color.FromArgb(222, 214, 146),   // 紫棠·松花
@@ -4760,6 +6354,168 @@ namespace SpaceSimulator
             Color.FromArgb(226, 200, 150),   // 紫茉莉·香槟金
             Color.FromArgb(214, 208, 200),   // 紫茉莉·米灰
             Color.FromArgb(226, 214, 190),   // 紫茉莉·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫薇·月白
+            Color.FromArgb(222, 230, 214),   // 紫薇·玉色
+            Color.FromArgb(222, 214, 146),   // 紫薇·松花
+            Color.FromArgb(214, 190, 206),   // 紫薇·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫薇·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫薇·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫薇·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫薇·米灰
+            Color.FromArgb(226, 214, 190),   // 紫薇·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫葵·月白
+            Color.FromArgb(222, 230, 214),   // 紫葵·玉色
+            Color.FromArgb(222, 214, 146),   // 紫葵·松花
+            Color.FromArgb(214, 190, 206),   // 紫葵·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫葵·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫葵·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫葵·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫葵·米灰
+            Color.FromArgb(226, 214, 190),   // 紫葵·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫荷·月白
+            Color.FromArgb(222, 230, 214),   // 紫荷·玉色
+            Color.FromArgb(222, 214, 146),   // 紫荷·松花
+            Color.FromArgb(214, 190, 206),   // 紫荷·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫荷·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫荷·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫荷·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫荷·米灰
+            Color.FromArgb(226, 214, 190),   // 紫荷·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫鹃·月白
+            Color.FromArgb(222, 230, 214),   // 紫鹃·玉色
+            Color.FromArgb(222, 214, 146),   // 紫鹃·松花
+            Color.FromArgb(214, 190, 206),   // 紫鹃·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫鹃·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫鹃·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫鹃·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫鹃·米灰
+            Color.FromArgb(226, 214, 190),   // 紫鹃·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫竹·月白
+            Color.FromArgb(222, 230, 214),   // 紫竹·玉色
+            Color.FromArgb(222, 214, 146),   // 紫竹·松花
+            Color.FromArgb(214, 190, 206),   // 紫竹·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫竹·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫竹·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫竹·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫竹·米灰
+            Color.FromArgb(226, 214, 190),   // 紫竹·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫芸·月白
+            Color.FromArgb(222, 230, 214),   // 紫芸·玉色
+            Color.FromArgb(222, 214, 146),   // 紫芸·松花
+            Color.FromArgb(214, 190, 206),   // 紫芸·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫芸·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫芸·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫芸·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫芸·米灰
+            Color.FromArgb(226, 214, 190),   // 紫芸·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫芝·月白
+            Color.FromArgb(222, 230, 214),   // 紫芝·玉色
+            Color.FromArgb(222, 214, 146),   // 紫芝·松花
+            Color.FromArgb(214, 190, 206),   // 紫芝·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫芝·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫芝·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫芝·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫芝·米灰
+            Color.FromArgb(226, 214, 190),   // 紫芝·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫菱·月白
+            Color.FromArgb(222, 230, 214),   // 紫菱·玉色
+            Color.FromArgb(222, 214, 146),   // 紫菱·松花
+            Color.FromArgb(214, 190, 206),   // 紫菱·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫菱·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫菱·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫菱·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫菱·米灰
+            Color.FromArgb(226, 214, 190),   // 紫菱·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫兰·月白
+            Color.FromArgb(222, 230, 214),   // 紫兰·玉色
+            Color.FromArgb(222, 214, 146),   // 紫兰·松花
+            Color.FromArgb(214, 190, 206),   // 紫兰·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫兰·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫兰·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫兰·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫兰·米灰
+            Color.FromArgb(226, 214, 190),   // 紫兰·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫梅·月白
+            Color.FromArgb(222, 230, 214),   // 紫梅·玉色
+            Color.FromArgb(222, 214, 146),   // 紫梅·松花
+            Color.FromArgb(214, 190, 206),   // 紫梅·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫梅·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫梅·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫梅·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫梅·米灰
+            Color.FromArgb(226, 214, 190),   // 紫梅·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫霜·月白
+            Color.FromArgb(222, 230, 214),   // 紫霜·玉色
+            Color.FromArgb(222, 214, 146),   // 紫霜·松花
+            Color.FromArgb(214, 190, 206),   // 紫霜·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫霜·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫霜·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫霜·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫霜·米灰
+            Color.FromArgb(226, 214, 190),   // 紫霜·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫绡·月白
+            Color.FromArgb(222, 230, 214),   // 紫绡·玉色
+            Color.FromArgb(222, 214, 146),   // 紫绡·松花
+            Color.FromArgb(214, 190, 206),   // 紫绡·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫绡·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫绡·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫绡·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫绡·米灰
+            Color.FromArgb(226, 214, 190),   // 紫绡·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫绫·月白
+            Color.FromArgb(222, 230, 214),   // 紫绫·玉色
+            Color.FromArgb(222, 214, 146),   // 紫绫·松花
+            Color.FromArgb(214, 190, 206),   // 紫绫·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫绫·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫绫·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫绫·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫绫·米灰
+            Color.FromArgb(226, 214, 190),   // 紫绫·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫罗·月白
+            Color.FromArgb(222, 230, 214),   // 紫罗·玉色
+            Color.FromArgb(222, 214, 146),   // 紫罗·松花
+            Color.FromArgb(214, 190, 206),   // 紫罗·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫罗·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫罗·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫罗·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫罗·米灰
+            Color.FromArgb(226, 214, 190),   // 紫罗·燕麦
+            Color.FromArgb(232, 240, 244),   // 藤萝·月白
+            Color.FromArgb(222, 230, 214),   // 藤萝·玉色
+            Color.FromArgb(222, 214, 146),   // 藤萝·松花
+            Color.FromArgb(214, 190, 206),   // 藤萝·藕荷
+            Color.FromArgb(240, 196, 200),   // 藤萝·桃粉
+            Color.FromArgb(248, 232, 178),   // 藤萝·奶油黄
+            Color.FromArgb(226, 200, 150),   // 藤萝·香槟金
+            Color.FromArgb(214, 208, 200),   // 藤萝·米灰
+            Color.FromArgb(226, 214, 190),   // 藤萝·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫乌·月白
+            Color.FromArgb(222, 230, 214),   // 紫乌·玉色
+            Color.FromArgb(222, 214, 146),   // 紫乌·松花
+            Color.FromArgb(214, 190, 206),   // 紫乌·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫乌·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫乌·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫乌·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫乌·米灰
+            Color.FromArgb(226, 214, 190),   // 紫乌·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫黛·月白
+            Color.FromArgb(222, 230, 214),   // 紫黛·玉色
+            Color.FromArgb(222, 214, 146),   // 紫黛·松花
+            Color.FromArgb(214, 190, 206),   // 紫黛·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫黛·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫黛·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫黛·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫黛·米灰
+            Color.FromArgb(226, 214, 190),   // 紫黛·燕麦
+            Color.FromArgb(232, 240, 244),   // 紫雾·月白
+            Color.FromArgb(222, 230, 214),   // 紫雾·玉色
+            Color.FromArgb(222, 214, 146),   // 紫雾·松花
+            Color.FromArgb(214, 190, 206),   // 紫雾·藕荷
+            Color.FromArgb(240, 196, 200),   // 紫雾·桃粉
+            Color.FromArgb(248, 232, 178),   // 紫雾·奶油黄
+            Color.FromArgb(226, 200, 150),   // 紫雾·香槟金
+            Color.FromArgb(214, 208, 200),   // 紫雾·米灰
+            Color.FromArgb(226, 214, 190),   // 紫雾·燕麦
             Color.FromArgb(232, 240, 244),   // 琥珀·月白
             Color.FromArgb(222, 230, 214),   // 琥珀·玉色
             Color.FromArgb(222, 214, 146),   // 琥珀·松花
@@ -5048,6 +6804,132 @@ namespace SpaceSimulator
             Color.FromArgb(226, 200, 150),   // 香槟·香槟金
             Color.FromArgb(214, 208, 200),   // 香槟·米灰
             Color.FromArgb(226, 214, 190),   // 香槟·燕麦
+            Color.FromArgb(232, 240, 244),   // 蜜金·月白
+            Color.FromArgb(222, 230, 214),   // 蜜金·玉色
+            Color.FromArgb(222, 214, 146),   // 蜜金·松花
+            Color.FromArgb(214, 190, 206),   // 蜜金·藕荷
+            Color.FromArgb(240, 196, 200),   // 蜜金·桃粉
+            Color.FromArgb(248, 232, 178),   // 蜜金·奶油黄
+            Color.FromArgb(226, 200, 150),   // 蜜金·香槟金
+            Color.FromArgb(214, 208, 200),   // 蜜金·米灰
+            Color.FromArgb(226, 214, 190),   // 蜜金·燕麦
+            Color.FromArgb(232, 240, 244),   // 稻金·月白
+            Color.FromArgb(222, 230, 214),   // 稻金·玉色
+            Color.FromArgb(222, 214, 146),   // 稻金·松花
+            Color.FromArgb(214, 190, 206),   // 稻金·藕荷
+            Color.FromArgb(240, 196, 200),   // 稻金·桃粉
+            Color.FromArgb(248, 232, 178),   // 稻金·奶油黄
+            Color.FromArgb(226, 200, 150),   // 稻金·香槟金
+            Color.FromArgb(214, 208, 200),   // 稻金·米灰
+            Color.FromArgb(226, 214, 190),   // 稻金·燕麦
+            Color.FromArgb(232, 240, 244),   // 沙黄·月白
+            Color.FromArgb(222, 230, 214),   // 沙黄·玉色
+            Color.FromArgb(222, 214, 146),   // 沙黄·松花
+            Color.FromArgb(214, 190, 206),   // 沙黄·藕荷
+            Color.FromArgb(240, 196, 200),   // 沙黄·桃粉
+            Color.FromArgb(248, 232, 178),   // 沙黄·奶油黄
+            Color.FromArgb(226, 200, 150),   // 沙黄·香槟金
+            Color.FromArgb(214, 208, 200),   // 沙黄·米灰
+            Color.FromArgb(226, 214, 190),   // 沙黄·燕麦
+            Color.FromArgb(232, 240, 244),   // 焦黄·月白
+            Color.FromArgb(222, 230, 214),   // 焦黄·玉色
+            Color.FromArgb(222, 214, 146),   // 焦黄·松花
+            Color.FromArgb(214, 190, 206),   // 焦黄·藕荷
+            Color.FromArgb(240, 196, 200),   // 焦黄·桃粉
+            Color.FromArgb(248, 232, 178),   // 焦黄·奶油黄
+            Color.FromArgb(226, 200, 150),   // 焦黄·香槟金
+            Color.FromArgb(214, 208, 200),   // 焦黄·米灰
+            Color.FromArgb(226, 214, 190),   // 焦黄·燕麦
+            Color.FromArgb(232, 240, 244),   // 秋黄·月白
+            Color.FromArgb(222, 230, 214),   // 秋黄·玉色
+            Color.FromArgb(222, 214, 146),   // 秋黄·松花
+            Color.FromArgb(214, 190, 206),   // 秋黄·藕荷
+            Color.FromArgb(240, 196, 200),   // 秋黄·桃粉
+            Color.FromArgb(248, 232, 178),   // 秋黄·奶油黄
+            Color.FromArgb(226, 200, 150),   // 秋黄·香槟金
+            Color.FromArgb(214, 208, 200),   // 秋黄·米灰
+            Color.FromArgb(226, 214, 190),   // 秋黄·燕麦
+            Color.FromArgb(232, 240, 244),   // 橙红·月白
+            Color.FromArgb(222, 230, 214),   // 橙红·玉色
+            Color.FromArgb(222, 214, 146),   // 橙红·松花
+            Color.FromArgb(214, 190, 206),   // 橙红·藕荷
+            Color.FromArgb(240, 196, 200),   // 橙红·桃粉
+            Color.FromArgb(248, 232, 178),   // 橙红·奶油黄
+            Color.FromArgb(226, 200, 150),   // 橙红·香槟金
+            Color.FromArgb(214, 208, 200),   // 橙红·米灰
+            Color.FromArgb(226, 214, 190),   // 橙红·燕麦
+            Color.FromArgb(232, 240, 244),   // 橘橙·月白
+            Color.FromArgb(222, 230, 214),   // 橘橙·玉色
+            Color.FromArgb(222, 214, 146),   // 橘橙·松花
+            Color.FromArgb(214, 190, 206),   // 橘橙·藕荷
+            Color.FromArgb(240, 196, 200),   // 橘橙·桃粉
+            Color.FromArgb(248, 232, 178),   // 橘橙·奶油黄
+            Color.FromArgb(226, 200, 150),   // 橘橙·香槟金
+            Color.FromArgb(214, 208, 200),   // 橘橙·米灰
+            Color.FromArgb(226, 214, 190),   // 橘橙·燕麦
+            Color.FromArgb(232, 240, 244),   // 金橘·月白
+            Color.FromArgb(222, 230, 214),   // 金橘·玉色
+            Color.FromArgb(222, 214, 146),   // 金橘·松花
+            Color.FromArgb(214, 190, 206),   // 金橘·藕荷
+            Color.FromArgb(240, 196, 200),   // 金橘·桃粉
+            Color.FromArgb(248, 232, 178),   // 金橘·奶油黄
+            Color.FromArgb(226, 200, 150),   // 金橘·香槟金
+            Color.FromArgb(214, 208, 200),   // 金橘·米灰
+            Color.FromArgb(226, 214, 190),   // 金橘·燕麦
+            Color.FromArgb(232, 240, 244),   // 琥珀黄·月白
+            Color.FromArgb(222, 230, 214),   // 琥珀黄·玉色
+            Color.FromArgb(222, 214, 146),   // 琥珀黄·松花
+            Color.FromArgb(214, 190, 206),   // 琥珀黄·藕荷
+            Color.FromArgb(240, 196, 200),   // 琥珀黄·桃粉
+            Color.FromArgb(248, 232, 178),   // 琥珀黄·奶油黄
+            Color.FromArgb(226, 200, 150),   // 琥珀黄·香槟金
+            Color.FromArgb(214, 208, 200),   // 琥珀黄·米灰
+            Color.FromArgb(226, 214, 190),   // 琥珀黄·燕麦
+            Color.FromArgb(232, 240, 244),   // 麦黄·月白
+            Color.FromArgb(222, 230, 214),   // 麦黄·玉色
+            Color.FromArgb(222, 214, 146),   // 麦黄·松花
+            Color.FromArgb(214, 190, 206),   // 麦黄·藕荷
+            Color.FromArgb(240, 196, 200),   // 麦黄·桃粉
+            Color.FromArgb(248, 232, 178),   // 麦黄·奶油黄
+            Color.FromArgb(226, 200, 150),   // 麦黄·香槟金
+            Color.FromArgb(214, 208, 200),   // 麦黄·米灰
+            Color.FromArgb(226, 214, 190),   // 麦黄·燕麦
+            Color.FromArgb(232, 240, 244),   // 蜜柑·月白
+            Color.FromArgb(222, 230, 214),   // 蜜柑·玉色
+            Color.FromArgb(222, 214, 146),   // 蜜柑·松花
+            Color.FromArgb(214, 190, 206),   // 蜜柑·藕荷
+            Color.FromArgb(240, 196, 200),   // 蜜柑·桃粉
+            Color.FromArgb(248, 232, 178),   // 蜜柑·奶油黄
+            Color.FromArgb(226, 200, 150),   // 蜜柑·香槟金
+            Color.FromArgb(214, 208, 200),   // 蜜柑·米灰
+            Color.FromArgb(226, 214, 190),   // 蜜柑·燕麦
+            Color.FromArgb(232, 240, 244),   // 落日金·月白
+            Color.FromArgb(222, 230, 214),   // 落日金·玉色
+            Color.FromArgb(222, 214, 146),   // 落日金·松花
+            Color.FromArgb(214, 190, 206),   // 落日金·藕荷
+            Color.FromArgb(240, 196, 200),   // 落日金·桃粉
+            Color.FromArgb(248, 232, 178),   // 落日金·奶油黄
+            Color.FromArgb(226, 200, 150),   // 落日金·香槟金
+            Color.FromArgb(214, 208, 200),   // 落日金·米灰
+            Color.FromArgb(226, 214, 190),   // 落日金·燕麦
+            Color.FromArgb(232, 240, 244),   // 赭金·月白
+            Color.FromArgb(222, 230, 214),   // 赭金·玉色
+            Color.FromArgb(222, 214, 146),   // 赭金·松花
+            Color.FromArgb(214, 190, 206),   // 赭金·藕荷
+            Color.FromArgb(240, 196, 200),   // 赭金·桃粉
+            Color.FromArgb(248, 232, 178),   // 赭金·奶油黄
+            Color.FromArgb(226, 200, 150),   // 赭金·香槟金
+            Color.FromArgb(214, 208, 200),   // 赭金·米灰
+            Color.FromArgb(226, 214, 190),   // 赭金·燕麦
+            Color.FromArgb(232, 240, 244),   // 铜黄·月白
+            Color.FromArgb(222, 230, 214),   // 铜黄·玉色
+            Color.FromArgb(222, 214, 146),   // 铜黄·松花
+            Color.FromArgb(214, 190, 206),   // 铜黄·藕荷
+            Color.FromArgb(240, 196, 200),   // 铜黄·桃粉
+            Color.FromArgb(248, 232, 178),   // 铜黄·奶油黄
+            Color.FromArgb(226, 200, 150),   // 铜黄·香槟金
+            Color.FromArgb(214, 208, 200),   // 铜黄·米灰
+            Color.FromArgb(226, 214, 190),   // 铜黄·燕麦
             Color.FromArgb(232, 240, 244),   // 玄色·月白
             Color.FromArgb(222, 230, 214),   // 玄色·玉色
             Color.FromArgb(222, 214, 146),   // 玄色·松花
@@ -5327,6 +7209,96 @@ namespace SpaceSimulator
             Color.FromArgb(226, 200, 150),   // 茶褐·香槟金
             Color.FromArgb(214, 208, 200),   // 茶褐·米灰
             Color.FromArgb(226, 214, 190),   // 茶褐·燕麦
+            Color.FromArgb(232, 240, 244),   // 石白·月白
+            Color.FromArgb(222, 230, 214),   // 石白·玉色
+            Color.FromArgb(222, 214, 146),   // 石白·松花
+            Color.FromArgb(214, 190, 206),   // 石白·藕荷
+            Color.FromArgb(240, 196, 200),   // 石白·桃粉
+            Color.FromArgb(248, 232, 178),   // 石白·奶油黄
+            Color.FromArgb(226, 200, 150),   // 石白·香槟金
+            Color.FromArgb(214, 208, 200),   // 石白·米灰
+            Color.FromArgb(226, 214, 190),   // 石白·燕麦
+            Color.FromArgb(232, 240, 244),   // 灰蓝·月白
+            Color.FromArgb(222, 230, 214),   // 灰蓝·玉色
+            Color.FromArgb(222, 214, 146),   // 灰蓝·松花
+            Color.FromArgb(214, 190, 206),   // 灰蓝·藕荷
+            Color.FromArgb(240, 196, 200),   // 灰蓝·桃粉
+            Color.FromArgb(248, 232, 178),   // 灰蓝·奶油黄
+            Color.FromArgb(226, 200, 150),   // 灰蓝·香槟金
+            Color.FromArgb(214, 208, 200),   // 灰蓝·米灰
+            Color.FromArgb(226, 214, 190),   // 灰蓝·燕麦
+            Color.FromArgb(232, 240, 244),   // 灰棕·月白
+            Color.FromArgb(222, 230, 214),   // 灰棕·玉色
+            Color.FromArgb(222, 214, 146),   // 灰棕·松花
+            Color.FromArgb(214, 190, 206),   // 灰棕·藕荷
+            Color.FromArgb(240, 196, 200),   // 灰棕·桃粉
+            Color.FromArgb(248, 232, 178),   // 灰棕·奶油黄
+            Color.FromArgb(226, 200, 150),   // 灰棕·香槟金
+            Color.FromArgb(214, 208, 200),   // 灰棕·米灰
+            Color.FromArgb(226, 214, 190),   // 灰棕·燕麦
+            Color.FromArgb(232, 240, 244),   // 米褐·月白
+            Color.FromArgb(222, 230, 214),   // 米褐·玉色
+            Color.FromArgb(222, 214, 146),   // 米褐·松花
+            Color.FromArgb(214, 190, 206),   // 米褐·藕荷
+            Color.FromArgb(240, 196, 200),   // 米褐·桃粉
+            Color.FromArgb(248, 232, 178),   // 米褐·奶油黄
+            Color.FromArgb(226, 200, 150),   // 米褐·香槟金
+            Color.FromArgb(214, 208, 200),   // 米褐·米灰
+            Color.FromArgb(226, 214, 190),   // 米褐·燕麦
+            Color.FromArgb(232, 240, 244),   // 灰紫·月白
+            Color.FromArgb(222, 230, 214),   // 灰紫·玉色
+            Color.FromArgb(222, 214, 146),   // 灰紫·松花
+            Color.FromArgb(214, 190, 206),   // 灰紫·藕荷
+            Color.FromArgb(240, 196, 200),   // 灰紫·桃粉
+            Color.FromArgb(248, 232, 178),   // 灰紫·奶油黄
+            Color.FromArgb(226, 200, 150),   // 灰紫·香槟金
+            Color.FromArgb(214, 208, 200),   // 灰紫·米灰
+            Color.FromArgb(226, 214, 190),   // 灰紫·燕麦
+            Color.FromArgb(232, 240, 244),   // 素白·月白
+            Color.FromArgb(222, 230, 214),   // 素白·玉色
+            Color.FromArgb(222, 214, 146),   // 素白·松花
+            Color.FromArgb(214, 190, 206),   // 素白·藕荷
+            Color.FromArgb(240, 196, 200),   // 素白·桃粉
+            Color.FromArgb(248, 232, 178),   // 素白·奶油黄
+            Color.FromArgb(226, 200, 150),   // 素白·香槟金
+            Color.FromArgb(214, 208, 200),   // 素白·米灰
+            Color.FromArgb(226, 214, 190),   // 素白·燕麦
+            Color.FromArgb(232, 240, 244),   // 浅灰·月白
+            Color.FromArgb(222, 230, 214),   // 浅灰·玉色
+            Color.FromArgb(222, 214, 146),   // 浅灰·松花
+            Color.FromArgb(214, 190, 206),   // 浅灰·藕荷
+            Color.FromArgb(240, 196, 200),   // 浅灰·桃粉
+            Color.FromArgb(248, 232, 178),   // 浅灰·奶油黄
+            Color.FromArgb(226, 200, 150),   // 浅灰·香槟金
+            Color.FromArgb(214, 208, 200),   // 浅灰·米灰
+            Color.FromArgb(226, 214, 190),   // 浅灰·燕麦
+            Color.FromArgb(232, 240, 244),   // 深灰·月白
+            Color.FromArgb(222, 230, 214),   // 深灰·玉色
+            Color.FromArgb(222, 214, 146),   // 深灰·松花
+            Color.FromArgb(214, 190, 206),   // 深灰·藕荷
+            Color.FromArgb(240, 196, 200),   // 深灰·桃粉
+            Color.FromArgb(248, 232, 178),   // 深灰·奶油黄
+            Color.FromArgb(226, 200, 150),   // 深灰·香槟金
+            Color.FromArgb(214, 208, 200),   // 深灰·米灰
+            Color.FromArgb(226, 214, 190),   // 深灰·燕麦
+            Color.FromArgb(232, 240, 244),   // 霜灰·月白
+            Color.FromArgb(222, 230, 214),   // 霜灰·玉色
+            Color.FromArgb(222, 214, 146),   // 霜灰·松花
+            Color.FromArgb(214, 190, 206),   // 霜灰·藕荷
+            Color.FromArgb(240, 196, 200),   // 霜灰·桃粉
+            Color.FromArgb(248, 232, 178),   // 霜灰·奶油黄
+            Color.FromArgb(226, 200, 150),   // 霜灰·香槟金
+            Color.FromArgb(214, 208, 200),   // 霜灰·米灰
+            Color.FromArgb(226, 214, 190),   // 霜灰·燕麦
+            Color.FromArgb(232, 240, 244),   // 岩灰·月白
+            Color.FromArgb(222, 230, 214),   // 岩灰·玉色
+            Color.FromArgb(222, 214, 146),   // 岩灰·松花
+            Color.FromArgb(214, 190, 206),   // 岩灰·藕荷
+            Color.FromArgb(240, 196, 200),   // 岩灰·桃粉
+            Color.FromArgb(248, 232, 178),   // 岩灰·奶油黄
+            Color.FromArgb(226, 200, 150),   // 岩灰·香槟金
+            Color.FromArgb(214, 208, 200),   // 岩灰·米灰
+            Color.FromArgb(226, 214, 190),   // 岩灰·燕麦
             Color.FromArgb(232, 240, 244),   // 荧光青·月白
             Color.FromArgb(222, 230, 214),   // 荧光青·玉色
             Color.FromArgb(222, 214, 146),   // 荧光青·松花
@@ -5426,6 +7398,24 @@ namespace SpaceSimulator
             Color.FromArgb(226, 200, 150),   // 荧光紫·香槟金
             Color.FromArgb(214, 208, 200),   // 荧光紫·米灰
             Color.FromArgb(226, 214, 190),   // 荧光紫·燕麦
+            Color.FromArgb(232, 240, 244),   // 电光绿·月白
+            Color.FromArgb(222, 230, 214),   // 电光绿·玉色
+            Color.FromArgb(222, 214, 146),   // 电光绿·松花
+            Color.FromArgb(214, 190, 206),   // 电光绿·藕荷
+            Color.FromArgb(240, 196, 200),   // 电光绿·桃粉
+            Color.FromArgb(248, 232, 178),   // 电光绿·奶油黄
+            Color.FromArgb(226, 200, 150),   // 电光绿·香槟金
+            Color.FromArgb(214, 208, 200),   // 电光绿·米灰
+            Color.FromArgb(226, 214, 190),   // 电光绿·燕麦
+            Color.FromArgb(232, 240, 244),   // 霓虹黄·月白
+            Color.FromArgb(222, 230, 214),   // 霓虹黄·玉色
+            Color.FromArgb(222, 214, 146),   // 霓虹黄·松花
+            Color.FromArgb(214, 190, 206),   // 霓虹黄·藕荷
+            Color.FromArgb(240, 196, 200),   // 霓虹黄·桃粉
+            Color.FromArgb(248, 232, 178),   // 霓虹黄·奶油黄
+            Color.FromArgb(226, 200, 150),   // 霓虹黄·香槟金
+            Color.FromArgb(214, 208, 200),   // 霓虹黄·米灰
+            Color.FromArgb(226, 214, 190),   // 霓虹黄·燕麦
             Color.FromArgb(38, 38, 44),   // 朱砂·玄色
             Color.FromArgb(238, 168, 96),   // 孔雀青·杏橘
             Color.FromArgb(176, 150, 200),   // 翡翠·紫丁香
@@ -5461,23 +7451,33 @@ namespace SpaceSimulator
             Color.FromArgb(186, 190, 192),   // 藕花·银灰
             Color.FromArgb(222, 230, 214),   // 松风·玉色
             Color.FromArgb(196, 168, 110),   // 玄墨·金砂
+            Color.FromArgb(242, 244, 240),   // 黛青·素白
+            Color.FromArgb(30, 32, 40),   // 柳绿·墨玄
+            Color.FromArgb(238, 242, 246),   // 绯红·霜白
+            Color.FromArgb(240, 236, 226),   // 青莲·骨白
+            Color.FromArgb(30, 32, 40),   // 鹅黄·墨玄
+            Color.FromArgb(238, 242, 246),   // 紫薇·霜白
+            Color.FromArgb(26, 28, 34),   // 海蓝·玄色
+            Color.FromArgb(26, 28, 34),   // 柿红·玄色
+            Color.FromArgb(166, 166, 160),   // 紫竹·烟灰
+            Color.FromArgb(186, 190, 192),   // 玄墨·银灰
         };
 
         /// <summary>单色主题数量（0 … SinglesCount-1）。</summary>
         public const int SinglesCount = 89;
         /// <summary>手工挑的古风双色套数：古风 9 + 雅集 9。</summary>
         public const int CuratedPairs = 18;
-        /// <summary>「主色 × 辅色」色系搭配：262 个主色 × 9 个辅色 = 2358 套，从 SinglesCount+CuratedPairs 开始。</summary>
-        public static readonly string[] FamilyNames = { "靛青", "深海蓝", "孔雀青", "藏青", "石青", "天青", "雾霾蓝", "深空蓝", "午夜蓝", "深海青", "青碧", "碧蓝", "瓷青", "松石绿", "群青", "普鲁士蓝", "青金", "湖蓝", "砚蓝", "霁青", "晴蓝", "沉蓝", "幽蓝", "冰青", "雪青", "苍青", "苍蓝", "黛青", "玄蓝", "雾青", "玄青", "澄蓝", "松蓝", "冷青", "海青", "幽青", "静蓝", "墨青", "秋蓝", "云青", "莲青", "汀蓝", "浅青", "深靛", "绀青", "石蓝", "蓝碧", "潭青", "涧青", "汀青", "寒青", "蓝烟", "烟青", "玉青", "露青", "望青", "澜青", "汐蓝", "潮青", "松针墨绿", "森林绿", "苔绿", "墨绿", "竹青", "橄榄绿", "苔藓绿", "翡翠", "草绿", "鼠尾草", "薄荷绿", "黄绿", "苍绿", "青苔", "深松", "孔雀绿", "苔痕", "松绿", "杉绿", "柳绿", "豆绿", "茶绿", "葱绿", "苔青", "碧绿", "浅绿", "嫩绿", "新绿", "春绿", "苍翠", "翠青", "玉绿", "墨翠", "石松", "竹绿", "苇绿", "水绿", "石绿", "橄榄青", "苹果绿", "抹茶", "芦绿", "桉绿", "松烟", "苇青", "蕨绿", "苔灰", "酒红", "胭脂红", "朱砂", "海棠红", "珊瑚粉", "枫叶红", "砖红", "珊瑚红", "玫红", "玫瑰粉", "猩红", "石榴红", "豆沙", "赤陶", "藕粉", "樱粉", "绯红", "桃红", "枣红", "铁锈红", "珊瑚", "玫瑰红", "苋红", "祭红", "妃色", "檀红", "茜红", "绛红", "蔷薇", "丹红", "赤丹", "火红", "胭脂粉", "樱花", "红梅", "朱樱", "薄红", "酡红", "嫣红", "红莲", "缇色", "紫棠", "绛紫", "暗紫", "藕紫", "葡萄紫", "梅子紫", "暮紫", "品紫", "紫罗兰", "兰紫", "紫丁香", "烟紫", "墨紫", "紫檀", "紫晶", "绛珠", "青莲", "雪紫", "丁香紫", "淡紫", "浅紫", "紫藤", "藤紫", "紫云", "紫烟", "紫陌", "紫苑", "紫贝", "紫堇", "檀紫", "蓝紫", "霞紫", "葡萄", "梅紫", "乌紫", "夜紫", "紫萝", "紫珠", "紫萍", "紫茸", "紫茉莉", "琥珀", "姜黄", "焦糖金", "南瓜橙", "琥珀橙", "杏橘", "银杏金", "柠檬黄", "麦穗", "蜜橘", "秋葵黄", "金桂", "鹅黄", "藤黄", "橙黄", "橘黄", "杏黄", "土黄", "沙金", "铜金", "蜜黄", "橘红", "落日橙", "蜜橙", "稻黄", "苇黄", "秋香", "金棕", "赭黄", "米黄", "象牙", "香槟", "玄色", "栗壳棕", "铁灰", "黛蓝", "石墨", "驼褐", "乌木", "霜雪蓝灰", "米灰", "燕麦", "赭石", "焦糖", "驼色", "岩石灰", "橄榄褐", "陶土", "烟灰", "银灰", "铅灰", "炭黑", "墨黑", "乌灰", "石灰", "灰白", "素灰", "银白", "白灰", "灰褐", "深褐", "檀褐", "茶褐", "荧光青", "电光紫", "电光青", "荧光绿", "荧光橙", "洋红", "激光蓝", "荧光黄", "电光粉", "霓虹粉", "荧光紫" };
+        /// <summary>「主色 × 辅色」色系搭配：372 个主色 × 9 个辅色 = 3348 套，从 SinglesCount+CuratedPairs 开始。</summary>
+        public static readonly string[] FamilyNames = { "靛青", "深海蓝", "孔雀青", "藏青", "石青", "天青", "雾霾蓝", "深空蓝", "午夜蓝", "深海青", "青碧", "碧蓝", "瓷青", "松石绿", "群青", "普鲁士蓝", "青金", "湖蓝", "砚蓝", "霁青", "晴蓝", "沉蓝", "幽蓝", "冰青", "雪青", "苍青", "苍蓝", "黛青", "玄蓝", "雾青", "玄青", "澄蓝", "松蓝", "冷青", "海青", "幽青", "静蓝", "墨青", "秋蓝", "云青", "莲青", "汀蓝", "浅青", "深靛", "绀青", "石蓝", "蓝碧", "潭青", "涧青", "汀青", "寒青", "蓝烟", "烟青", "玉青", "露青", "望青", "澜青", "汐蓝", "潮青", "霜青", "水青", "澄青", "天蓝", "湖青", "石黛", "青墨", "深苍", "苍黛", "烟蓝", "蓝灰", "静青", "幽黛", "海蓝", "涛青", "沉青", "素青", "寒蓝", "沁蓝", "霁蓝", "天碧", "碧青", "砚青", "冷蓝", "秋青", "云蓝", "露蓝", "松针墨绿", "森林绿", "苔绿", "墨绿", "竹青", "橄榄绿", "苔藓绿", "翡翠", "草绿", "鼠尾草", "薄荷绿", "黄绿", "苍绿", "青苔", "深松", "孔雀绿", "苔痕", "松绿", "杉绿", "柳绿", "豆绿", "茶绿", "葱绿", "苔青", "碧绿", "浅绿", "嫩绿", "新绿", "春绿", "苍翠", "翠青", "玉绿", "墨翠", "石松", "竹绿", "苇绿", "水绿", "石绿", "橄榄青", "苹果绿", "抹茶", "芦绿", "桉绿", "松烟", "苇青", "蕨绿", "苔灰", "松青", "杉青", "柳青", "豆青", "茶青", "葱青", "竹翠", "翠绿", "浅翠", "春碧", "新碧", "芦青", "苇翠", "蕨青", "桉青", "苹果青", "抹茶绿", "草青", "嫩青", "苔碧", "苍碧", "酒红", "胭脂红", "朱砂", "海棠红", "珊瑚粉", "枫叶红", "砖红", "珊瑚红", "玫红", "玫瑰粉", "猩红", "石榴红", "豆沙", "赤陶", "藕粉", "樱粉", "绯红", "桃红", "枣红", "铁锈红", "珊瑚", "玫瑰红", "苋红", "祭红", "妃色", "檀红", "茜红", "绛红", "蔷薇", "丹红", "赤丹", "火红", "胭脂粉", "樱花", "红梅", "朱樱", "薄红", "酡红", "嫣红", "红莲", "缇色", "杏粉", "樱红", "玫粉", "珊瑚橘", "柿红", "枣泥", "酒玫", "胭脂赤", "海棠粉", "桃夭", "榴红", "赤樱", "茜粉", "绯桃", "红檀", "绛桃", "朱槿", "藕红", "紫棠", "绛紫", "暗紫", "藕紫", "葡萄紫", "梅子紫", "暮紫", "品紫", "紫罗兰", "兰紫", "紫丁香", "烟紫", "墨紫", "紫檀", "紫晶", "绛珠", "青莲", "雪紫", "丁香紫", "淡紫", "浅紫", "紫藤", "藤紫", "紫云", "紫烟", "紫陌", "紫苑", "紫贝", "紫堇", "檀紫", "蓝紫", "霞紫", "葡萄", "梅紫", "乌紫", "夜紫", "紫萝", "紫珠", "紫萍", "紫茸", "紫茉莉", "紫薇", "紫葵", "紫荷", "紫鹃", "紫竹", "紫芸", "紫芝", "紫菱", "紫兰", "紫梅", "紫霜", "紫绡", "紫绫", "紫罗", "藤萝", "紫乌", "紫黛", "紫雾", "琥珀", "姜黄", "焦糖金", "南瓜橙", "琥珀橙", "杏橘", "银杏金", "柠檬黄", "麦穗", "蜜橘", "秋葵黄", "金桂", "鹅黄", "藤黄", "橙黄", "橘黄", "杏黄", "土黄", "沙金", "铜金", "蜜黄", "橘红", "落日橙", "蜜橙", "稻黄", "苇黄", "秋香", "金棕", "赭黄", "米黄", "象牙", "香槟", "蜜金", "稻金", "沙黄", "焦黄", "秋黄", "橙红", "橘橙", "金橘", "琥珀黄", "麦黄", "蜜柑", "落日金", "赭金", "铜黄", "玄色", "栗壳棕", "铁灰", "黛蓝", "石墨", "驼褐", "乌木", "霜雪蓝灰", "米灰", "燕麦", "赭石", "焦糖", "驼色", "岩石灰", "橄榄褐", "陶土", "烟灰", "银灰", "铅灰", "炭黑", "墨黑", "乌灰", "石灰", "灰白", "素灰", "银白", "白灰", "灰褐", "深褐", "檀褐", "茶褐", "石白", "灰蓝", "灰棕", "米褐", "灰紫", "素白", "浅灰", "深灰", "霜灰", "岩灰", "荧光青", "电光紫", "电光青", "荧光绿", "荧光橙", "洋红", "激光蓝", "荧光黄", "电光粉", "霓虹粉", "荧光紫", "电光绿", "霓虹黄" };
         public const int FamilySize = 9;
         public static int FamilyStart { get { return SinglesCount + CuratedPairs; } }
         /// <summary>最后一段「混搭」在 Swatches 里的起点与套数。</summary>
         public static int MixStart { get { return FamilyStart + FamilyNames.Length * FamilySize; } }
-        public const int MixCount = 35;
-        /// <summary>色系分组：把 262 个主色按色相切成 7 组，主题专区左栏只列这 7 行。</summary>
+        public const int MixCount = 45;
+        /// <summary>色系分组：把 372 个主色按色相切成 7 组，主题专区左栏只列这 7 行。</summary>
         public static readonly string[] BucketNames = { "蓝青", "绿", "红粉", "紫", "黄橙", "中性", "霓虹" };
-        public static readonly int[] BucketStart = { 0, 59, 106, 147, 188, 220, 251 };
-        public static readonly int[] BucketCount = { 59, 47, 41, 41, 32, 31, 11 };
+        public static readonly int[] BucketStart = { 0, 86, 154, 213, 272, 318, 359 };
+        public static readonly int[] BucketCount = { 86, 68, 59, 59, 46, 41, 13 };
         /// <summary>取某一格搭配的第二色；单色格返回 Empty。</summary>
         public static Color SecondOf(int slot)
         {
@@ -6126,6 +8126,249 @@ namespace SpaceSimulator
             "潮青·香槟金",
             "潮青·米灰",
             "潮青·燕麦",
+            "霜青·月白",
+            "霜青·玉色",
+            "霜青·松花",
+            "霜青·藕荷",
+            "霜青·桃粉",
+            "霜青·奶油黄",
+            "霜青·香槟金",
+            "霜青·米灰",
+            "霜青·燕麦",
+            "水青·月白",
+            "水青·玉色",
+            "水青·松花",
+            "水青·藕荷",
+            "水青·桃粉",
+            "水青·奶油黄",
+            "水青·香槟金",
+            "水青·米灰",
+            "水青·燕麦",
+            "澄青·月白",
+            "澄青·玉色",
+            "澄青·松花",
+            "澄青·藕荷",
+            "澄青·桃粉",
+            "澄青·奶油黄",
+            "澄青·香槟金",
+            "澄青·米灰",
+            "澄青·燕麦",
+            "天蓝·月白",
+            "天蓝·玉色",
+            "天蓝·松花",
+            "天蓝·藕荷",
+            "天蓝·桃粉",
+            "天蓝·奶油黄",
+            "天蓝·香槟金",
+            "天蓝·米灰",
+            "天蓝·燕麦",
+            "湖青·月白",
+            "湖青·玉色",
+            "湖青·松花",
+            "湖青·藕荷",
+            "湖青·桃粉",
+            "湖青·奶油黄",
+            "湖青·香槟金",
+            "湖青·米灰",
+            "湖青·燕麦",
+            "石黛·月白",
+            "石黛·玉色",
+            "石黛·松花",
+            "石黛·藕荷",
+            "石黛·桃粉",
+            "石黛·奶油黄",
+            "石黛·香槟金",
+            "石黛·米灰",
+            "石黛·燕麦",
+            "青墨·月白",
+            "青墨·玉色",
+            "青墨·松花",
+            "青墨·藕荷",
+            "青墨·桃粉",
+            "青墨·奶油黄",
+            "青墨·香槟金",
+            "青墨·米灰",
+            "青墨·燕麦",
+            "深苍·月白",
+            "深苍·玉色",
+            "深苍·松花",
+            "深苍·藕荷",
+            "深苍·桃粉",
+            "深苍·奶油黄",
+            "深苍·香槟金",
+            "深苍·米灰",
+            "深苍·燕麦",
+            "苍黛·月白",
+            "苍黛·玉色",
+            "苍黛·松花",
+            "苍黛·藕荷",
+            "苍黛·桃粉",
+            "苍黛·奶油黄",
+            "苍黛·香槟金",
+            "苍黛·米灰",
+            "苍黛·燕麦",
+            "烟蓝·月白",
+            "烟蓝·玉色",
+            "烟蓝·松花",
+            "烟蓝·藕荷",
+            "烟蓝·桃粉",
+            "烟蓝·奶油黄",
+            "烟蓝·香槟金",
+            "烟蓝·米灰",
+            "烟蓝·燕麦",
+            "蓝灰·月白",
+            "蓝灰·玉色",
+            "蓝灰·松花",
+            "蓝灰·藕荷",
+            "蓝灰·桃粉",
+            "蓝灰·奶油黄",
+            "蓝灰·香槟金",
+            "蓝灰·米灰",
+            "蓝灰·燕麦",
+            "静青·月白",
+            "静青·玉色",
+            "静青·松花",
+            "静青·藕荷",
+            "静青·桃粉",
+            "静青·奶油黄",
+            "静青·香槟金",
+            "静青·米灰",
+            "静青·燕麦",
+            "幽黛·月白",
+            "幽黛·玉色",
+            "幽黛·松花",
+            "幽黛·藕荷",
+            "幽黛·桃粉",
+            "幽黛·奶油黄",
+            "幽黛·香槟金",
+            "幽黛·米灰",
+            "幽黛·燕麦",
+            "海蓝·月白",
+            "海蓝·玉色",
+            "海蓝·松花",
+            "海蓝·藕荷",
+            "海蓝·桃粉",
+            "海蓝·奶油黄",
+            "海蓝·香槟金",
+            "海蓝·米灰",
+            "海蓝·燕麦",
+            "涛青·月白",
+            "涛青·玉色",
+            "涛青·松花",
+            "涛青·藕荷",
+            "涛青·桃粉",
+            "涛青·奶油黄",
+            "涛青·香槟金",
+            "涛青·米灰",
+            "涛青·燕麦",
+            "沉青·月白",
+            "沉青·玉色",
+            "沉青·松花",
+            "沉青·藕荷",
+            "沉青·桃粉",
+            "沉青·奶油黄",
+            "沉青·香槟金",
+            "沉青·米灰",
+            "沉青·燕麦",
+            "素青·月白",
+            "素青·玉色",
+            "素青·松花",
+            "素青·藕荷",
+            "素青·桃粉",
+            "素青·奶油黄",
+            "素青·香槟金",
+            "素青·米灰",
+            "素青·燕麦",
+            "寒蓝·月白",
+            "寒蓝·玉色",
+            "寒蓝·松花",
+            "寒蓝·藕荷",
+            "寒蓝·桃粉",
+            "寒蓝·奶油黄",
+            "寒蓝·香槟金",
+            "寒蓝·米灰",
+            "寒蓝·燕麦",
+            "沁蓝·月白",
+            "沁蓝·玉色",
+            "沁蓝·松花",
+            "沁蓝·藕荷",
+            "沁蓝·桃粉",
+            "沁蓝·奶油黄",
+            "沁蓝·香槟金",
+            "沁蓝·米灰",
+            "沁蓝·燕麦",
+            "霁蓝·月白",
+            "霁蓝·玉色",
+            "霁蓝·松花",
+            "霁蓝·藕荷",
+            "霁蓝·桃粉",
+            "霁蓝·奶油黄",
+            "霁蓝·香槟金",
+            "霁蓝·米灰",
+            "霁蓝·燕麦",
+            "天碧·月白",
+            "天碧·玉色",
+            "天碧·松花",
+            "天碧·藕荷",
+            "天碧·桃粉",
+            "天碧·奶油黄",
+            "天碧·香槟金",
+            "天碧·米灰",
+            "天碧·燕麦",
+            "碧青·月白",
+            "碧青·玉色",
+            "碧青·松花",
+            "碧青·藕荷",
+            "碧青·桃粉",
+            "碧青·奶油黄",
+            "碧青·香槟金",
+            "碧青·米灰",
+            "碧青·燕麦",
+            "砚青·月白",
+            "砚青·玉色",
+            "砚青·松花",
+            "砚青·藕荷",
+            "砚青·桃粉",
+            "砚青·奶油黄",
+            "砚青·香槟金",
+            "砚青·米灰",
+            "砚青·燕麦",
+            "冷蓝·月白",
+            "冷蓝·玉色",
+            "冷蓝·松花",
+            "冷蓝·藕荷",
+            "冷蓝·桃粉",
+            "冷蓝·奶油黄",
+            "冷蓝·香槟金",
+            "冷蓝·米灰",
+            "冷蓝·燕麦",
+            "秋青·月白",
+            "秋青·玉色",
+            "秋青·松花",
+            "秋青·藕荷",
+            "秋青·桃粉",
+            "秋青·奶油黄",
+            "秋青·香槟金",
+            "秋青·米灰",
+            "秋青·燕麦",
+            "云蓝·月白",
+            "云蓝·玉色",
+            "云蓝·松花",
+            "云蓝·藕荷",
+            "云蓝·桃粉",
+            "云蓝·奶油黄",
+            "云蓝·香槟金",
+            "云蓝·米灰",
+            "云蓝·燕麦",
+            "露蓝·月白",
+            "露蓝·玉色",
+            "露蓝·松花",
+            "露蓝·藕荷",
+            "露蓝·桃粉",
+            "露蓝·奶油黄",
+            "露蓝·香槟金",
+            "露蓝·米灰",
+            "露蓝·燕麦",
             "松针墨绿·月白",
             "松针墨绿·玉色",
             "松针墨绿·松花",
@@ -6549,6 +8792,195 @@ namespace SpaceSimulator
             "苔灰·香槟金",
             "苔灰·米灰",
             "苔灰·燕麦",
+            "松青·月白",
+            "松青·玉色",
+            "松青·松花",
+            "松青·藕荷",
+            "松青·桃粉",
+            "松青·奶油黄",
+            "松青·香槟金",
+            "松青·米灰",
+            "松青·燕麦",
+            "杉青·月白",
+            "杉青·玉色",
+            "杉青·松花",
+            "杉青·藕荷",
+            "杉青·桃粉",
+            "杉青·奶油黄",
+            "杉青·香槟金",
+            "杉青·米灰",
+            "杉青·燕麦",
+            "柳青·月白",
+            "柳青·玉色",
+            "柳青·松花",
+            "柳青·藕荷",
+            "柳青·桃粉",
+            "柳青·奶油黄",
+            "柳青·香槟金",
+            "柳青·米灰",
+            "柳青·燕麦",
+            "豆青·月白",
+            "豆青·玉色",
+            "豆青·松花",
+            "豆青·藕荷",
+            "豆青·桃粉",
+            "豆青·奶油黄",
+            "豆青·香槟金",
+            "豆青·米灰",
+            "豆青·燕麦",
+            "茶青·月白",
+            "茶青·玉色",
+            "茶青·松花",
+            "茶青·藕荷",
+            "茶青·桃粉",
+            "茶青·奶油黄",
+            "茶青·香槟金",
+            "茶青·米灰",
+            "茶青·燕麦",
+            "葱青·月白",
+            "葱青·玉色",
+            "葱青·松花",
+            "葱青·藕荷",
+            "葱青·桃粉",
+            "葱青·奶油黄",
+            "葱青·香槟金",
+            "葱青·米灰",
+            "葱青·燕麦",
+            "竹翠·月白",
+            "竹翠·玉色",
+            "竹翠·松花",
+            "竹翠·藕荷",
+            "竹翠·桃粉",
+            "竹翠·奶油黄",
+            "竹翠·香槟金",
+            "竹翠·米灰",
+            "竹翠·燕麦",
+            "翠绿·月白",
+            "翠绿·玉色",
+            "翠绿·松花",
+            "翠绿·藕荷",
+            "翠绿·桃粉",
+            "翠绿·奶油黄",
+            "翠绿·香槟金",
+            "翠绿·米灰",
+            "翠绿·燕麦",
+            "浅翠·月白",
+            "浅翠·玉色",
+            "浅翠·松花",
+            "浅翠·藕荷",
+            "浅翠·桃粉",
+            "浅翠·奶油黄",
+            "浅翠·香槟金",
+            "浅翠·米灰",
+            "浅翠·燕麦",
+            "春碧·月白",
+            "春碧·玉色",
+            "春碧·松花",
+            "春碧·藕荷",
+            "春碧·桃粉",
+            "春碧·奶油黄",
+            "春碧·香槟金",
+            "春碧·米灰",
+            "春碧·燕麦",
+            "新碧·月白",
+            "新碧·玉色",
+            "新碧·松花",
+            "新碧·藕荷",
+            "新碧·桃粉",
+            "新碧·奶油黄",
+            "新碧·香槟金",
+            "新碧·米灰",
+            "新碧·燕麦",
+            "芦青·月白",
+            "芦青·玉色",
+            "芦青·松花",
+            "芦青·藕荷",
+            "芦青·桃粉",
+            "芦青·奶油黄",
+            "芦青·香槟金",
+            "芦青·米灰",
+            "芦青·燕麦",
+            "苇翠·月白",
+            "苇翠·玉色",
+            "苇翠·松花",
+            "苇翠·藕荷",
+            "苇翠·桃粉",
+            "苇翠·奶油黄",
+            "苇翠·香槟金",
+            "苇翠·米灰",
+            "苇翠·燕麦",
+            "蕨青·月白",
+            "蕨青·玉色",
+            "蕨青·松花",
+            "蕨青·藕荷",
+            "蕨青·桃粉",
+            "蕨青·奶油黄",
+            "蕨青·香槟金",
+            "蕨青·米灰",
+            "蕨青·燕麦",
+            "桉青·月白",
+            "桉青·玉色",
+            "桉青·松花",
+            "桉青·藕荷",
+            "桉青·桃粉",
+            "桉青·奶油黄",
+            "桉青·香槟金",
+            "桉青·米灰",
+            "桉青·燕麦",
+            "苹果青·月白",
+            "苹果青·玉色",
+            "苹果青·松花",
+            "苹果青·藕荷",
+            "苹果青·桃粉",
+            "苹果青·奶油黄",
+            "苹果青·香槟金",
+            "苹果青·米灰",
+            "苹果青·燕麦",
+            "抹茶绿·月白",
+            "抹茶绿·玉色",
+            "抹茶绿·松花",
+            "抹茶绿·藕荷",
+            "抹茶绿·桃粉",
+            "抹茶绿·奶油黄",
+            "抹茶绿·香槟金",
+            "抹茶绿·米灰",
+            "抹茶绿·燕麦",
+            "草青·月白",
+            "草青·玉色",
+            "草青·松花",
+            "草青·藕荷",
+            "草青·桃粉",
+            "草青·奶油黄",
+            "草青·香槟金",
+            "草青·米灰",
+            "草青·燕麦",
+            "嫩青·月白",
+            "嫩青·玉色",
+            "嫩青·松花",
+            "嫩青·藕荷",
+            "嫩青·桃粉",
+            "嫩青·奶油黄",
+            "嫩青·香槟金",
+            "嫩青·米灰",
+            "嫩青·燕麦",
+            "苔碧·月白",
+            "苔碧·玉色",
+            "苔碧·松花",
+            "苔碧·藕荷",
+            "苔碧·桃粉",
+            "苔碧·奶油黄",
+            "苔碧·香槟金",
+            "苔碧·米灰",
+            "苔碧·燕麦",
+            "苍碧·月白",
+            "苍碧·玉色",
+            "苍碧·松花",
+            "苍碧·藕荷",
+            "苍碧·桃粉",
+            "苍碧·奶油黄",
+            "苍碧·香槟金",
+            "苍碧·米灰",
+            "苍碧·燕麦",
             "酒红·月白",
             "酒红·玉色",
             "酒红·松花",
@@ -6918,6 +9350,168 @@ namespace SpaceSimulator
             "缇色·香槟金",
             "缇色·米灰",
             "缇色·燕麦",
+            "杏粉·月白",
+            "杏粉·玉色",
+            "杏粉·松花",
+            "杏粉·藕荷",
+            "杏粉·桃粉",
+            "杏粉·奶油黄",
+            "杏粉·香槟金",
+            "杏粉·米灰",
+            "杏粉·燕麦",
+            "樱红·月白",
+            "樱红·玉色",
+            "樱红·松花",
+            "樱红·藕荷",
+            "樱红·桃粉",
+            "樱红·奶油黄",
+            "樱红·香槟金",
+            "樱红·米灰",
+            "樱红·燕麦",
+            "玫粉·月白",
+            "玫粉·玉色",
+            "玫粉·松花",
+            "玫粉·藕荷",
+            "玫粉·桃粉",
+            "玫粉·奶油黄",
+            "玫粉·香槟金",
+            "玫粉·米灰",
+            "玫粉·燕麦",
+            "珊瑚橘·月白",
+            "珊瑚橘·玉色",
+            "珊瑚橘·松花",
+            "珊瑚橘·藕荷",
+            "珊瑚橘·桃粉",
+            "珊瑚橘·奶油黄",
+            "珊瑚橘·香槟金",
+            "珊瑚橘·米灰",
+            "珊瑚橘·燕麦",
+            "柿红·月白",
+            "柿红·玉色",
+            "柿红·松花",
+            "柿红·藕荷",
+            "柿红·桃粉",
+            "柿红·奶油黄",
+            "柿红·香槟金",
+            "柿红·米灰",
+            "柿红·燕麦",
+            "枣泥·月白",
+            "枣泥·玉色",
+            "枣泥·松花",
+            "枣泥·藕荷",
+            "枣泥·桃粉",
+            "枣泥·奶油黄",
+            "枣泥·香槟金",
+            "枣泥·米灰",
+            "枣泥·燕麦",
+            "酒玫·月白",
+            "酒玫·玉色",
+            "酒玫·松花",
+            "酒玫·藕荷",
+            "酒玫·桃粉",
+            "酒玫·奶油黄",
+            "酒玫·香槟金",
+            "酒玫·米灰",
+            "酒玫·燕麦",
+            "胭脂赤·月白",
+            "胭脂赤·玉色",
+            "胭脂赤·松花",
+            "胭脂赤·藕荷",
+            "胭脂赤·桃粉",
+            "胭脂赤·奶油黄",
+            "胭脂赤·香槟金",
+            "胭脂赤·米灰",
+            "胭脂赤·燕麦",
+            "海棠粉·月白",
+            "海棠粉·玉色",
+            "海棠粉·松花",
+            "海棠粉·藕荷",
+            "海棠粉·桃粉",
+            "海棠粉·奶油黄",
+            "海棠粉·香槟金",
+            "海棠粉·米灰",
+            "海棠粉·燕麦",
+            "桃夭·月白",
+            "桃夭·玉色",
+            "桃夭·松花",
+            "桃夭·藕荷",
+            "桃夭·桃粉",
+            "桃夭·奶油黄",
+            "桃夭·香槟金",
+            "桃夭·米灰",
+            "桃夭·燕麦",
+            "榴红·月白",
+            "榴红·玉色",
+            "榴红·松花",
+            "榴红·藕荷",
+            "榴红·桃粉",
+            "榴红·奶油黄",
+            "榴红·香槟金",
+            "榴红·米灰",
+            "榴红·燕麦",
+            "赤樱·月白",
+            "赤樱·玉色",
+            "赤樱·松花",
+            "赤樱·藕荷",
+            "赤樱·桃粉",
+            "赤樱·奶油黄",
+            "赤樱·香槟金",
+            "赤樱·米灰",
+            "赤樱·燕麦",
+            "茜粉·月白",
+            "茜粉·玉色",
+            "茜粉·松花",
+            "茜粉·藕荷",
+            "茜粉·桃粉",
+            "茜粉·奶油黄",
+            "茜粉·香槟金",
+            "茜粉·米灰",
+            "茜粉·燕麦",
+            "绯桃·月白",
+            "绯桃·玉色",
+            "绯桃·松花",
+            "绯桃·藕荷",
+            "绯桃·桃粉",
+            "绯桃·奶油黄",
+            "绯桃·香槟金",
+            "绯桃·米灰",
+            "绯桃·燕麦",
+            "红檀·月白",
+            "红檀·玉色",
+            "红檀·松花",
+            "红檀·藕荷",
+            "红檀·桃粉",
+            "红檀·奶油黄",
+            "红檀·香槟金",
+            "红檀·米灰",
+            "红檀·燕麦",
+            "绛桃·月白",
+            "绛桃·玉色",
+            "绛桃·松花",
+            "绛桃·藕荷",
+            "绛桃·桃粉",
+            "绛桃·奶油黄",
+            "绛桃·香槟金",
+            "绛桃·米灰",
+            "绛桃·燕麦",
+            "朱槿·月白",
+            "朱槿·玉色",
+            "朱槿·松花",
+            "朱槿·藕荷",
+            "朱槿·桃粉",
+            "朱槿·奶油黄",
+            "朱槿·香槟金",
+            "朱槿·米灰",
+            "朱槿·燕麦",
+            "藕红·月白",
+            "藕红·玉色",
+            "藕红·松花",
+            "藕红·藕荷",
+            "藕红·桃粉",
+            "藕红·奶油黄",
+            "藕红·香槟金",
+            "藕红·米灰",
+            "藕红·燕麦",
             "紫棠·月白",
             "紫棠·玉色",
             "紫棠·松花",
@@ -7287,6 +9881,168 @@ namespace SpaceSimulator
             "紫茉莉·香槟金",
             "紫茉莉·米灰",
             "紫茉莉·燕麦",
+            "紫薇·月白",
+            "紫薇·玉色",
+            "紫薇·松花",
+            "紫薇·藕荷",
+            "紫薇·桃粉",
+            "紫薇·奶油黄",
+            "紫薇·香槟金",
+            "紫薇·米灰",
+            "紫薇·燕麦",
+            "紫葵·月白",
+            "紫葵·玉色",
+            "紫葵·松花",
+            "紫葵·藕荷",
+            "紫葵·桃粉",
+            "紫葵·奶油黄",
+            "紫葵·香槟金",
+            "紫葵·米灰",
+            "紫葵·燕麦",
+            "紫荷·月白",
+            "紫荷·玉色",
+            "紫荷·松花",
+            "紫荷·藕荷",
+            "紫荷·桃粉",
+            "紫荷·奶油黄",
+            "紫荷·香槟金",
+            "紫荷·米灰",
+            "紫荷·燕麦",
+            "紫鹃·月白",
+            "紫鹃·玉色",
+            "紫鹃·松花",
+            "紫鹃·藕荷",
+            "紫鹃·桃粉",
+            "紫鹃·奶油黄",
+            "紫鹃·香槟金",
+            "紫鹃·米灰",
+            "紫鹃·燕麦",
+            "紫竹·月白",
+            "紫竹·玉色",
+            "紫竹·松花",
+            "紫竹·藕荷",
+            "紫竹·桃粉",
+            "紫竹·奶油黄",
+            "紫竹·香槟金",
+            "紫竹·米灰",
+            "紫竹·燕麦",
+            "紫芸·月白",
+            "紫芸·玉色",
+            "紫芸·松花",
+            "紫芸·藕荷",
+            "紫芸·桃粉",
+            "紫芸·奶油黄",
+            "紫芸·香槟金",
+            "紫芸·米灰",
+            "紫芸·燕麦",
+            "紫芝·月白",
+            "紫芝·玉色",
+            "紫芝·松花",
+            "紫芝·藕荷",
+            "紫芝·桃粉",
+            "紫芝·奶油黄",
+            "紫芝·香槟金",
+            "紫芝·米灰",
+            "紫芝·燕麦",
+            "紫菱·月白",
+            "紫菱·玉色",
+            "紫菱·松花",
+            "紫菱·藕荷",
+            "紫菱·桃粉",
+            "紫菱·奶油黄",
+            "紫菱·香槟金",
+            "紫菱·米灰",
+            "紫菱·燕麦",
+            "紫兰·月白",
+            "紫兰·玉色",
+            "紫兰·松花",
+            "紫兰·藕荷",
+            "紫兰·桃粉",
+            "紫兰·奶油黄",
+            "紫兰·香槟金",
+            "紫兰·米灰",
+            "紫兰·燕麦",
+            "紫梅·月白",
+            "紫梅·玉色",
+            "紫梅·松花",
+            "紫梅·藕荷",
+            "紫梅·桃粉",
+            "紫梅·奶油黄",
+            "紫梅·香槟金",
+            "紫梅·米灰",
+            "紫梅·燕麦",
+            "紫霜·月白",
+            "紫霜·玉色",
+            "紫霜·松花",
+            "紫霜·藕荷",
+            "紫霜·桃粉",
+            "紫霜·奶油黄",
+            "紫霜·香槟金",
+            "紫霜·米灰",
+            "紫霜·燕麦",
+            "紫绡·月白",
+            "紫绡·玉色",
+            "紫绡·松花",
+            "紫绡·藕荷",
+            "紫绡·桃粉",
+            "紫绡·奶油黄",
+            "紫绡·香槟金",
+            "紫绡·米灰",
+            "紫绡·燕麦",
+            "紫绫·月白",
+            "紫绫·玉色",
+            "紫绫·松花",
+            "紫绫·藕荷",
+            "紫绫·桃粉",
+            "紫绫·奶油黄",
+            "紫绫·香槟金",
+            "紫绫·米灰",
+            "紫绫·燕麦",
+            "紫罗·月白",
+            "紫罗·玉色",
+            "紫罗·松花",
+            "紫罗·藕荷",
+            "紫罗·桃粉",
+            "紫罗·奶油黄",
+            "紫罗·香槟金",
+            "紫罗·米灰",
+            "紫罗·燕麦",
+            "藤萝·月白",
+            "藤萝·玉色",
+            "藤萝·松花",
+            "藤萝·藕荷",
+            "藤萝·桃粉",
+            "藤萝·奶油黄",
+            "藤萝·香槟金",
+            "藤萝·米灰",
+            "藤萝·燕麦",
+            "紫乌·月白",
+            "紫乌·玉色",
+            "紫乌·松花",
+            "紫乌·藕荷",
+            "紫乌·桃粉",
+            "紫乌·奶油黄",
+            "紫乌·香槟金",
+            "紫乌·米灰",
+            "紫乌·燕麦",
+            "紫黛·月白",
+            "紫黛·玉色",
+            "紫黛·松花",
+            "紫黛·藕荷",
+            "紫黛·桃粉",
+            "紫黛·奶油黄",
+            "紫黛·香槟金",
+            "紫黛·米灰",
+            "紫黛·燕麦",
+            "紫雾·月白",
+            "紫雾·玉色",
+            "紫雾·松花",
+            "紫雾·藕荷",
+            "紫雾·桃粉",
+            "紫雾·奶油黄",
+            "紫雾·香槟金",
+            "紫雾·米灰",
+            "紫雾·燕麦",
             "琥珀·月白",
             "琥珀·玉色",
             "琥珀·松花",
@@ -7575,6 +10331,132 @@ namespace SpaceSimulator
             "香槟·香槟金",
             "香槟·米灰",
             "香槟·燕麦",
+            "蜜金·月白",
+            "蜜金·玉色",
+            "蜜金·松花",
+            "蜜金·藕荷",
+            "蜜金·桃粉",
+            "蜜金·奶油黄",
+            "蜜金·香槟金",
+            "蜜金·米灰",
+            "蜜金·燕麦",
+            "稻金·月白",
+            "稻金·玉色",
+            "稻金·松花",
+            "稻金·藕荷",
+            "稻金·桃粉",
+            "稻金·奶油黄",
+            "稻金·香槟金",
+            "稻金·米灰",
+            "稻金·燕麦",
+            "沙黄·月白",
+            "沙黄·玉色",
+            "沙黄·松花",
+            "沙黄·藕荷",
+            "沙黄·桃粉",
+            "沙黄·奶油黄",
+            "沙黄·香槟金",
+            "沙黄·米灰",
+            "沙黄·燕麦",
+            "焦黄·月白",
+            "焦黄·玉色",
+            "焦黄·松花",
+            "焦黄·藕荷",
+            "焦黄·桃粉",
+            "焦黄·奶油黄",
+            "焦黄·香槟金",
+            "焦黄·米灰",
+            "焦黄·燕麦",
+            "秋黄·月白",
+            "秋黄·玉色",
+            "秋黄·松花",
+            "秋黄·藕荷",
+            "秋黄·桃粉",
+            "秋黄·奶油黄",
+            "秋黄·香槟金",
+            "秋黄·米灰",
+            "秋黄·燕麦",
+            "橙红·月白",
+            "橙红·玉色",
+            "橙红·松花",
+            "橙红·藕荷",
+            "橙红·桃粉",
+            "橙红·奶油黄",
+            "橙红·香槟金",
+            "橙红·米灰",
+            "橙红·燕麦",
+            "橘橙·月白",
+            "橘橙·玉色",
+            "橘橙·松花",
+            "橘橙·藕荷",
+            "橘橙·桃粉",
+            "橘橙·奶油黄",
+            "橘橙·香槟金",
+            "橘橙·米灰",
+            "橘橙·燕麦",
+            "金橘·月白",
+            "金橘·玉色",
+            "金橘·松花",
+            "金橘·藕荷",
+            "金橘·桃粉",
+            "金橘·奶油黄",
+            "金橘·香槟金",
+            "金橘·米灰",
+            "金橘·燕麦",
+            "琥珀黄·月白",
+            "琥珀黄·玉色",
+            "琥珀黄·松花",
+            "琥珀黄·藕荷",
+            "琥珀黄·桃粉",
+            "琥珀黄·奶油黄",
+            "琥珀黄·香槟金",
+            "琥珀黄·米灰",
+            "琥珀黄·燕麦",
+            "麦黄·月白",
+            "麦黄·玉色",
+            "麦黄·松花",
+            "麦黄·藕荷",
+            "麦黄·桃粉",
+            "麦黄·奶油黄",
+            "麦黄·香槟金",
+            "麦黄·米灰",
+            "麦黄·燕麦",
+            "蜜柑·月白",
+            "蜜柑·玉色",
+            "蜜柑·松花",
+            "蜜柑·藕荷",
+            "蜜柑·桃粉",
+            "蜜柑·奶油黄",
+            "蜜柑·香槟金",
+            "蜜柑·米灰",
+            "蜜柑·燕麦",
+            "落日金·月白",
+            "落日金·玉色",
+            "落日金·松花",
+            "落日金·藕荷",
+            "落日金·桃粉",
+            "落日金·奶油黄",
+            "落日金·香槟金",
+            "落日金·米灰",
+            "落日金·燕麦",
+            "赭金·月白",
+            "赭金·玉色",
+            "赭金·松花",
+            "赭金·藕荷",
+            "赭金·桃粉",
+            "赭金·奶油黄",
+            "赭金·香槟金",
+            "赭金·米灰",
+            "赭金·燕麦",
+            "铜黄·月白",
+            "铜黄·玉色",
+            "铜黄·松花",
+            "铜黄·藕荷",
+            "铜黄·桃粉",
+            "铜黄·奶油黄",
+            "铜黄·香槟金",
+            "铜黄·米灰",
+            "铜黄·燕麦",
             "玄色·月白",
             "玄色·玉色",
             "玄色·松花",
@@ -7854,6 +10736,96 @@ namespace SpaceSimulator
             "茶褐·香槟金",
             "茶褐·米灰",
             "茶褐·燕麦",
+            "石白·月白",
+            "石白·玉色",
+            "石白·松花",
+            "石白·藕荷",
+            "石白·桃粉",
+            "石白·奶油黄",
+            "石白·香槟金",
+            "石白·米灰",
+            "石白·燕麦",
+            "灰蓝·月白",
+            "灰蓝·玉色",
+            "灰蓝·松花",
+            "灰蓝·藕荷",
+            "灰蓝·桃粉",
+            "灰蓝·奶油黄",
+            "灰蓝·香槟金",
+            "灰蓝·米灰",
+            "灰蓝·燕麦",
+            "灰棕·月白",
+            "灰棕·玉色",
+            "灰棕·松花",
+            "灰棕·藕荷",
+            "灰棕·桃粉",
+            "灰棕·奶油黄",
+            "灰棕·香槟金",
+            "灰棕·米灰",
+            "灰棕·燕麦",
+            "米褐·月白",
+            "米褐·玉色",
+            "米褐·松花",
+            "米褐·藕荷",
+            "米褐·桃粉",
+            "米褐·奶油黄",
+            "米褐·香槟金",
+            "米褐·米灰",
+            "米褐·燕麦",
+            "灰紫·月白",
+            "灰紫·玉色",
+            "灰紫·松花",
+            "灰紫·藕荷",
+            "灰紫·桃粉",
+            "灰紫·奶油黄",
+            "灰紫·香槟金",
+            "灰紫·米灰",
+            "灰紫·燕麦",
+            "素白·月白",
+            "素白·玉色",
+            "素白·松花",
+            "素白·藕荷",
+            "素白·桃粉",
+            "素白·奶油黄",
+            "素白·香槟金",
+            "素白·米灰",
+            "素白·燕麦",
+            "浅灰·月白",
+            "浅灰·玉色",
+            "浅灰·松花",
+            "浅灰·藕荷",
+            "浅灰·桃粉",
+            "浅灰·奶油黄",
+            "浅灰·香槟金",
+            "浅灰·米灰",
+            "浅灰·燕麦",
+            "深灰·月白",
+            "深灰·玉色",
+            "深灰·松花",
+            "深灰·藕荷",
+            "深灰·桃粉",
+            "深灰·奶油黄",
+            "深灰·香槟金",
+            "深灰·米灰",
+            "深灰·燕麦",
+            "霜灰·月白",
+            "霜灰·玉色",
+            "霜灰·松花",
+            "霜灰·藕荷",
+            "霜灰·桃粉",
+            "霜灰·奶油黄",
+            "霜灰·香槟金",
+            "霜灰·米灰",
+            "霜灰·燕麦",
+            "岩灰·月白",
+            "岩灰·玉色",
+            "岩灰·松花",
+            "岩灰·藕荷",
+            "岩灰·桃粉",
+            "岩灰·奶油黄",
+            "岩灰·香槟金",
+            "岩灰·米灰",
+            "岩灰·燕麦",
             "荧光青·月白",
             "荧光青·玉色",
             "荧光青·松花",
@@ -7953,6 +10925,24 @@ namespace SpaceSimulator
             "荧光紫·香槟金",
             "荧光紫·米灰",
             "荧光紫·燕麦",
+            "电光绿·月白",
+            "电光绿·玉色",
+            "电光绿·松花",
+            "电光绿·藕荷",
+            "电光绿·桃粉",
+            "电光绿·奶油黄",
+            "电光绿·香槟金",
+            "电光绿·米灰",
+            "电光绿·燕麦",
+            "霓虹黄·月白",
+            "霓虹黄·玉色",
+            "霓虹黄·松花",
+            "霓虹黄·藕荷",
+            "霓虹黄·桃粉",
+            "霓虹黄·奶油黄",
+            "霓虹黄·香槟金",
+            "霓虹黄·米灰",
+            "霓虹黄·燕麦",
             "朱砂·玄色",
             "孔雀青·杏橘",
             "翡翠·紫丁香",
@@ -7988,6 +10978,16 @@ namespace SpaceSimulator
             "藕花·银灰",
             "松风·玉色",
             "玄墨·金砂",
+            "黛青·素白",
+            "柳绿·墨玄",
+            "绯红·霜白",
+            "青莲·骨白",
+            "鹅黄·墨玄",
+            "紫薇·霜白",
+            "海蓝·玄色",
+            "柿红·玄色",
+            "紫竹·烟灰",
+            "玄墨·银灰",
         };
 
         public static void SetAccent(Color c)
