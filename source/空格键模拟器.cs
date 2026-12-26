@@ -14,9 +14,9 @@ using WinTimer = System.Windows.Forms.Timer;
 [assembly: System.Reflection.AssemblyTitle("空格键模拟器")]
 [assembly: System.Reflection.AssemblyProduct("空格键模拟器")]
 [assembly: System.Reflection.AssemblyDescription("自动连发空格键的小工具")]
-[assembly: System.Reflection.AssemblyVersion("1.0.37.0")]
-[assembly: System.Reflection.AssemblyFileVersion("1.0.37.0")]
-[assembly: System.Reflection.AssemblyInformationalVersion("V1.0.37")]
+[assembly: System.Reflection.AssemblyVersion("1.4.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("1.4.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersion("V1.4")]
 
 namespace SpaceSimulator
 {
@@ -24,8 +24,8 @@ namespace SpaceSimulator
 
     internal static class AppInfo
     {
-        public const string Version = "1.0.37";
-        public const string Display = "V1.0.37";
+        public const string Version = "1.4";
+        public const string Display = "V1.4";
     }
     // ======================= 原生调用 =======================
 
