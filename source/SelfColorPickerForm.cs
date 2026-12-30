@@ -536,6 +536,9 @@ internal sealed class SelfColorPickerForm : Form
         {
             base.OnMouseDown(e);
             Point p = Cursor.Position;
+            Hide();
+            Application.DoEvents();
+            System.Threading.Thread.Sleep(90);
             using (Bitmap bmp = new Bitmap(1, 1))
             using (Graphics g = Graphics.FromImage(bmp))
             {
